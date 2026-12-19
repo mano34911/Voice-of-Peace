@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T19:25:53.407380+00:00",
+  "updated": "2026-12-19T22:25:11.297900+00:00",
   "stories": [
     {
       "id": "live-1",
@@ -18,20 +18,6 @@
     {
       "id": "live-2",
       "category": "Peace",
-      "headline": "In Italy, a new generation of peace activists pushes back as European countries rearm - NPR",
-      "summary": "Latest report from NPR.",
-      "source_line": "LIVE • NPR • Fri, 18 Dec 2026 23:51:57 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNR3d0N0RwMlh6Q3JzNkF1cTZhNy0wMVM1c0JZcy1zdGEyUDFNdzRkdTZscjZNeTJmY0JWXzdPMkxaSVUzUGJFWldUVDdpMEFVSjBBcGhTZ0Q3MkRGbEVmaU9sdXJ3Ykgtb0JhOGs4N3pOdThNUmxRUGcwQWlTTW1yTHZaeVJyMUZCUm9TbWFkdktucW9YNk9BMWprdFhZUHNaUVQtQlZSenFTdUR5eGtiTVl3RS11emhiTTI4LXcydUhEN1E5ZEFBMw?oc=5",
-      "image": "",
-      "reflection": {
-        "verse_text": "Seek peace and pursue it.",
-        "verse_reference": "Psalm 34:14",
-        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
-      }
-    },
-    {
-      "id": "live-3",
-      "category": "Peace",
       "headline": "Trump says Putin agreed to ‘Holiday Ceasefire’ in war on Ukraine - CNBC",
       "summary": "Latest report from CNBC.",
       "source_line": "LIVE • CNBC • Fri, 11 Dec 2026 17:32:33 GMT",
@@ -44,12 +30,26 @@
       }
     },
     {
+      "id": "live-3",
+      "category": "Peace",
+      "headline": "In Italy, a new generation of peace activists pushes back as European countries rearm - NPR",
+      "summary": "Latest report from NPR.",
+      "source_line": "LIVE • NPR • Fri, 18 Dec 2026 23:51:57 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNR3d0N0RwMlh6Q3JzNkF1cTZhNy0wMVM1c0JZcy1zdGEyUDFNdzRkdTZscjZNeTJmY0JWXzdPMkxaSVUzUGJFWldUVDdpMEFVSjBBcGhTZ0Q3MkRGbEVmaU9sdXJ3Ykgtb0JhOGs4N3pOdThNUmxRUGcwQWlTTW1yTHZaeVJyMUZCUm9TbWFkdktucW9YNk9BMWprdFhZUHNaUVQtQlZSenFTdUR5eGtiTVl3RS11emhiTTI4LXcydUhEN1E5ZEFBMw?oc=5",
+      "image": "",
+      "reflection": {
+        "verse_text": "Seek peace and pursue it.",
+        "verse_reference": "Psalm 34:14",
+        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
+      }
+    },
+    {
       "id": "live-4",
       "category": "Peace",
-      "headline": "The Future of Peace, Law, and Flourishing in Pope Leo's AI Encyclical // Events - Kroc Institute for International Peace Studies",
-      "summary": "Latest report from Kroc Institute for International Peace Studies.",
-      "source_line": "LIVE • Kroc Institute for International Peace Studies • Fri, 18 Dec 2026 23:38:47 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM3JXZVFkYW5mOGJ0dF9kamk3Z2lYbWZBcmdIR0xpMU1lVDVqXzhNLURhOXdmQXRTSTJhWThMOFByWkRMOEhwbnhXNERIUHIzMXZyWkNGRGF3TXlkNXZvUTBDaVVQWkFlM2JfazlRSkxydlJaTTczUmplcXQ4ZjkzNGZnWU5ibVhUSHhOQnlIc0RYaHZYem9hOWNRdzR0MldxYWFzLUswTjB4TnlaREhmOFJjN05oNTFZ?oc=5",
+      "headline": "Hamas accuses Israel's Eisenkot of 'blatant disregard' for Gaza ceasefire - France 24",
+      "summary": "Latest report from France 24.",
+      "source_line": "LIVE • France 24 • Sat, 19 Dec 2026 13:03:35 GMT",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcFhxckRiSUpUcUNzWUJXRTVYWVJxREc4TDFFbFJ1U2xnZGphMDM0RUswb29LU2NqTmp4TzVUVFMxcTJ6LWtaRUlJb3lvZl9tbk0yRjJaZTl1amgwX1RvSDRIaFJLZmlIdFR4Y3JuQkxveTdZZHpwVU9HbE9tUzJmbzRyd05HUnZVSmJfb0lpOWlXYldDbldzak1GZUZQN3c3R080TkRQdU5sRDJ5VWZPdTFnUm1JU1VzMnlYTg?oc=5",
       "image": "",
       "reflection": {
         "verse_text": "Seek peace and pursue it.",
@@ -60,10 +60,10 @@
     {
       "id": "live-5",
       "category": "Peace",
-      "headline": "Hamas accuses Eisenkot of 'blatant disregard' for Gaza ceasefire - The New Arab",
-      "summary": "Latest report from The New Arab.",
-      "source_line": "LIVE • The New Arab • Sat, 19 Dec 2026 15:00:59 GMT",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNm1jb0stRThBdWFaeDRJR0x6SEdsV3M3QjRqNHJ4LVVvcG0zMTlxVU8xVE5tblJubVpDLUxkUU5LSTdFMHA3ZmNuQTEzUm03d1J4ZzB3cENtdXlCVVRYbXc5VzgyVTZtVjd0dE9TQnNQZnhyV2p1MFZxWDRzSUdTYzVfX0ZGZF9xQnBWMtIBkgFBVV95cUxOcjBWM3U0WHNLLXpFdmVJTDhJNmE4QmJVRmpYME5aWVBuVWE2S0xuY0k1TVZPVWZiODVwNmNNVDhTMjZnOVpmc2NiY2FtaXY2bjcxRGV1WXVpX19TWVZsRjBSV1JQSjVGVWQtNmpiVTZ4NWg3MWsyOGxDaUVYaU9MSGRHTE56TTlnQ3ZYQXJYLTMzdw?oc=5",
+      "headline": "Security Council LIVE: How do we make peace last? - UN News",
+      "summary": "Latest report from UN News.",
+      "source_line": "LIVE • UN News • Wed, 16 Dec 2026 14:59:31 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1BZ2x2V085Y3ZBZndGWHNZMXZpQmN3ZXd3WU41MjJMaWljWkRfcUM2MFQ5THFuMG16cG0xVG5oZ0pWRWVFX29MVWRfM3NZVHFPaW1ZMnhFUQ?oc=5",
       "image": "",
       "reflection": {
         "verse_text": "Seek peace and pursue it.",
@@ -74,10 +74,10 @@
     {
       "id": "live-6",
       "category": "Peace",
-      "headline": "Security Council LIVE: How do we make peace last? - UN News",
-      "summary": "Latest report from UN News.",
-      "source_line": "LIVE • UN News • Wed, 16 Dec 2026 14:59:31 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1BZ2x2V085Y3ZBZndGWHNZMXZpQmN3ZXd3WU41MjJMaWljWkRfcUM2MFQ5THFuMG16cG0xVG5oZ0pWRWVFX29MVWRfM3NZVHFPaW1ZMnhFUQ?oc=5",
+      "headline": "Hamas official accuses Eisenkot of ‘blatant disregard’ for Gaza ceasefire - The Times of Israel",
+      "summary": "Latest report from The Times of Israel.",
+      "source_line": "LIVE • The Times of Israel • Sat, 19 Dec 2026 19:51:41 GMT",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQUlhN3JWTDg4dk90dGVTdDFBZS16akZoQW44bGRmVU12RWpVTWpXTGJhNTlWbk40Y3pMLVdackJyTkdXZXFUbGFMVTd1Z3l4QVJFMDBrNGEtTmN1cXM2MG5xWUxSVWJRR00tWDNsbHJyeXV4OFRadU16cE9hUFB6bURIUUJnUDdETUs0UWdZaEo4UnJiMGFKc0FIamRTejRyTWpTMtIBqgFBVV95cUxQUU1XeXMwTXVNeWIxTHJEMGdncWhKZ1VNOHd2UUNOQ3B0Z0d4eTNxYUVKWmtvOVhOSzJmUWR4OTVXWndXVkJNRlFHRkI3WjNGd2VzNDlFMUNVMHJJcWxLS1JxYWo5dG9EUF9WNHFETUVMUUZXanRSM3d3QkR2MTVieGRnanVEc19uMDNnX085OFc2UVZmSks3WVkyUHZRZG52V25NaTJCYWt6Zw?oc=5",
       "image": "",
       "reflection": {
         "verse_text": "Seek peace and pursue it.",
@@ -102,10 +102,10 @@
     {
       "id": "live-8",
       "category": "Peace",
-      "headline": "Hamas accuses Eisenkot of 'blatant disregard' for Gaza ceasefire - A News",
-      "summary": "Latest report from A News.",
-      "source_line": "LIVE • A News • Sat, 19 Dec 2026 12:51:43 GMT",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUGJjTS14amFrek12TXVaSzc5MnR5VU45TXg3ZVRZWURnR0d3OVpQem1lTjlGbDQ5S054eV9WaXh1SWxJcnpUM09CbUxMaEl3aHZoYkFseEZJdHZ1Z09lQWlobU1qejBqODE1RTNUNmp0YllwSnVZNjNkcU9ZWmdib2RFbDdPZ2ZhaHhUQzcwOTR4NHdnVjUtV0NmWUtTRzBFYlRNRVktVdIBrAFBVV95cUxQbXZmOUxjVlB0SS1KS2pvQkNNV1RvMS1WMGlQUHdwMkJ4LTNxZGZVdXpMTkdGcXgxZ25uVzJVWVlqWHBUU1VsWmtTdEF5WFBiRzFOZWg3OEdJMnRadU8xMVkzTnVQbHphS0ltZms1LThCelNUM3JJVmJlQkVoOFlreVBjdGZsQmRGcElpLThtRFRPZkdXYzBxek1PQXl5WGJscHpRbU5KUjF1cWw4?oc=5",
+      "headline": "The Future of Peace, Law, and Flourishing in Pope Leo's AI Encyclical // Events - Kroc Institute for International Peace Studies",
+      "summary": "Latest report from Kroc Institute for International Peace Studies.",
+      "source_line": "LIVE • Kroc Institute for International Peace Studies • Fri, 18 Dec 2026 23:38:47 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM3JXZVFkYW5mOGJ0dF9kamk3Z2lYbWZBcmdIR0xpMU1lVDVqXzhNLURhOXdmQXRTSTJhWThMOFByWkRMOEhwbnhXNERIUHIzMXZyWkNGRGF3TXlkNXZvUTBDaVVQWkFlM2JfazlRSkxydlJaTTczUmplcXQ4ZjkzNGZnWU5ibVhUSHhOQnlIc0RYaHZYem9hOWNRdzR0MldxYWFzLUswTjB4TnlaREhmOFJjN05oNTFZ?oc=5",
       "image": "",
       "reflection": {
         "verse_text": "Seek peace and pursue it.",
@@ -115,20 +115,6 @@
     },
     {
       "id": "live-9",
-      "category": "Peace",
-      "headline": "George and Amal Clooney were presented with the International Peace and Education Award from the Vatican. \n\nRead more below. - Facebook",
-      "summary": "Latest report from Facebook.",
-      "source_line": "LIVE • Facebook • Sat, 19 Dec 2026 13:00:16 GMT",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQV8xUjJUdm5zSF85X3JzVkdDZ3dzS0FZcXZVQ1F4LTllYzBtV1cwNE12elBHaGtJdGdiZ1REX1htT1NoQnVueEJKY3NaN3R4UHJxcUNXNEZzVUI1dWY3VmdHZ2RNQ2J2c1FKdHhMTkc2bVN0dFBYdnJVWjBqWV85SjZ3WUtOVGU5NkNlQVVRS0NUMm5kdW5oVDJrYzRjbU5hQ1RvcFo4U2t2RXM1WHY4aDhPQ3I2Ym1nNDh6ek1fRkMzbFRURDRSTk9mZGxyNjBYeGZvRQ?oc=5",
-      "image": "",
-      "reflection": {
-        "verse_text": "Seek peace and pursue it.",
-        "verse_reference": "Psalm 34:14",
-        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
-      }
-    },
-    {
-      "id": "live-10",
       "category": "Peace",
       "headline": "The Board of Peace “Breakthrough” That Isn’t - Carnegie Endowment for International Peace",
       "summary": "Latest report from Carnegie Endowment for International Peace.",
@@ -142,12 +128,12 @@
       }
     },
     {
-      "id": "live-11",
+      "id": "live-10",
       "category": "Peace",
-      "headline": "What’s Next for U.S. Energy Diplomacy After the NDAA Setback? - CSIS | Center for Strategic and International Studies",
-      "summary": "Latest report from CSIS | Center for Strategic and International Studies.",
-      "source_line": "LIVE • CSIS | Center for Strategic and International Studies • Fri, 18 Dec 2026 20:18:19 GMT",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQa25kMHZMSkRMQm9xcmxSbjYyYWRyRkRSeTNERnJlVzBhSVRocGJZUFB5cVZod1V0QXFJMmxYSld3RGNYNmZta0ZRcDdtckxzbmRSMkV2OGpQWVJ2QnhLR2c2SC10X1paT08tMHpXei1jQlpmRi1Ob0ZjSmtsQmNkQjhicHRZQQ?oc=5",
+      "headline": "Hamas accuses Eisenkot of ‘blatant disregard’ for Gaza ceasefire - Al Arabiya English",
+      "summary": "Latest report from Al Arabiya English.",
+      "source_line": "LIVE • Al Arabiya English • Sat, 19 Dec 2026 11:55:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQN3V1UHI2dmlrX3ZvQnlDVnRiYk0zX3NWeDJiQWhnR2NWSndkRXhzaGh6QndONXhoaTVIMDIzZlBfd0dyZHdGd2RhUGw5WVV2aUtCdWtsV0NmdFVSU2dTdjdlR1hWLWJGazlNMGhGcVBmNGkwQk85bHlrYmxuSmRONnU1XzVaRUcydWZ3dnVUZms4U29yVS00UTZZUVNGaGwtRnhfLW1CYTRmbGRKNUdwRl9ETTc0SWxJYVpVZtIBwgFBVV95cUxPNVpmNmdXb2JGdkJ6bVZNaGpEazVnSHVfSFZ5V1VVSFFtMl9aNjlCd1JTYnR5N3ozLVdxc0twQ1JVSVcxcXVETG8wb1cxVFhjeDZDS0Npd0JuemZnVW8xdXRTSE5CVVlOaUxpRksyanBuWFJzZU1yeFRUaEl1SGdPMVNwMjhOdTRUNnN5eE1aanQ5c3U4aXQwNDlhUnNnalduZms5Y1JSSklTeTc4NU9zeUU0ZTV6bmZiN21FaGJPZlBSZw?oc=5",
       "image": "",
       "reflection": {
         "verse_text": "Seek peace and pursue it.",
@@ -156,7 +142,7 @@
       }
     },
     {
-      "id": "live-12",
+      "id": "live-11",
       "category": "Peace",
       "headline": "Board of Peace and Cairo sign deal to train new Gaza police force in Egypt - BBC",
       "summary": "Latest report from BBC.",
@@ -170,7 +156,49 @@
       }
     },
     {
+      "id": "live-12",
+      "category": "Peace",
+      "headline": "European Peace Facility: Council adopts €20 million package to support the Army of the Republic of North Macedonia - Council, European Union",
+      "summary": "Latest report from Council, European Union.",
+      "source_line": "LIVE • Council, European Union • Fri, 18 Dec 2026 11:23:17 GMT",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNNXJRVGpBMDNGR1VSaEY4bHJMMkpmMzN3OFN0VG85VUt0VkVGSXVNZU1uY08tT09MRHg3VjQ1aTlXYU5ZRmU4NHpsTG1RaEFRY3hEeDhYQzEyNEdrV2FFbGdFYlhRR084Y2hEcWJFSG9KeER0ODY3VXBhOWlWZlZXeG5tSG92QVF4UkdSa2x3VThtek9kRXhQYmpvMFhKdFZsZFZveXZ6cmNGZ1hiSlgtdC0tMlpqR2ZJUEo1Yll6eGZnbUg3aHY4YVNDWXpCT28xblJHMzBKUHR4NXNfQlI3WU9WU08tNjZVTDFDbGN0RjgwUjdwRmJzUHBjT2hiTklLQ25qOGQ2TWltM1JQ?oc=5",
+      "image": "",
+      "reflection": {
+        "verse_text": "Seek peace and pursue it.",
+        "verse_reference": "Psalm 34:14",
+        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
+      }
+    },
+    {
       "id": "live-13",
+      "category": "Peace",
+      "headline": "Hamas accuses Eisenkot of 'blatant disregard' for Gaza ceasefire - A News",
+      "summary": "Latest report from A News.",
+      "source_line": "LIVE • A News • Sat, 19 Dec 2026 12:51:43 GMT",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUGJjTS14amFrek12TXVaSzc5MnR5VU45TXg3ZVRZWURnR0d3OVpQem1lTjlGbDQ5S054eV9WaXh1SWxJcnpUM09CbUxMaEl3aHZoYkFseEZJdHZ1Z09lQWlobU1qejBqODE1RTNUNmp0YllwSnVZNjNkcU9ZWmdib2RFbDdPZ2ZhaHhUQzcwOTR4NHdnVjUtV0NmWUtTRzBFYlRNRVktVdIBrAFBVV95cUxQbXZmOUxjVlB0SS1KS2pvQkNNV1RvMS1WMGlQUHdwMkJ4LTNxZGZVdXpMTkdGcXgxZ25uVzJVWVlqWHBUU1VsWmtTdEF5WFBiRzFOZWg3OEdJMnRadU8xMVkzTnVQbHphS0ltZms1LThCelNUM3JJVmJlQkVoOFlreVBjdGZsQmRGcElpLThtRFRPZkdXYzBxek1PQXl5WGJscHpRbU5KUjF1cWw4?oc=5",
+      "image": "",
+      "reflection": {
+        "verse_text": "Seek peace and pursue it.",
+        "verse_reference": "Psalm 34:14",
+        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
+      }
+    },
+    {
+      "id": "live-14",
+      "category": "Peace",
+      "headline": "George and Amal Clooney were presented with the International Peace and Education Award from the Vatican. \n\nRead more below. - Facebook",
+      "summary": "Latest report from Facebook.",
+      "source_line": "LIVE • Facebook • Sat, 19 Dec 2026 13:00:16 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQV8xUjJUdm5zSF85X3JzVkdDZ3dzS0FZcXZVQ1F4LTllYzBtV1cwNE12elBHaGtJdGdiZ1REX1htT1NoQnVueEJKY3NaN3R4UHJxcUNXNEZzVUI1dWY3VmdHZ2RNQ2J2c1FKdHhMTkc2bVN0dFBYdnJVWjBqWV85SjZ3WUtOVGU5NkNlQVVRS0NUMm5kdW5oVDJrYzRjbU5hQ1RvcFo4U2t2RXM1WHY4aDhPQ3I2Ym1nNDh6ek1fRkMzbFRURDRSTk9mZGxyNjBYeGZvRQ?oc=5",
+      "image": "",
+      "reflection": {
+        "verse_text": "Seek peace and pursue it.",
+        "verse_reference": "Psalm 34:14",
+        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
+      }
+    },
+    {
+      "id": "live-15",
       "category": "Peace",
       "headline": "Hamas accuses new Israeli Prime Minister Eisenkot of 'disregard' for Gaza ceasefire - Middle East Eye",
       "summary": "Latest report from Middle East Eye.",
@@ -184,7 +212,21 @@
       }
     },
     {
-      "id": "live-14",
+      "id": "live-16",
+      "category": "Peace",
+      "headline": "China calls Japan's updated security documents threat to regional peace - Japan Today",
+      "summary": "Latest report from Japan Today.",
+      "source_line": "LIVE • Japan Today • Sat, 19 Dec 2026 20:49:34 GMT",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMmtuNE9CUUNRNHZyYVl5MW1lWkw2Y3hRUzdEZERLYWNLSDJRSGVHVV9fUjNrS1pWZ3l6NUhrMGswelJHb281UEM0ZF94SFdfWmRobHUyOXM0dF90ZTFCMFZ0OEticWVaeDg0N0M5WWF6Qlg3dnhtRDVlb0s0NDQyRDRPSGdTRTdFQUtyNzNkM3pjVGt5NGN5NFpDeUlOUUVBamZmdXpxMGRfb2UzMk9LSVh3?oc=5",
+      "image": "",
+      "reflection": {
+        "verse_text": "Seek peace and pursue it.",
+        "verse_reference": "Psalm 34:14",
+        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
+      }
+    },
+    {
+      "id": "live-17",
       "category": "Peace",
       "headline": "Inaugural Peace Concert Set for New Year’s Day in Old Saybrook - LymeLine.com",
       "summary": "Latest report from LymeLine.com.",
@@ -198,49 +240,21 @@
       }
     },
     {
-      "id": "live-15",
-      "category": "Peace",
-      "headline": "FAITH MATTERS: Finding peace through the Prince of Peace - Northwest Arkansas Democrat-Gazette",
-      "summary": "Latest report from Northwest Arkansas Democrat-Gazette.",
-      "source_line": "LIVE • Northwest Arkansas Democrat-Gazette • Sat, 19 Dec 2026 00:55:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVlo5dDNHbFFRZG5VbHAwTVo4VWRqYS1oSnIyS0I4Nk5oSzFsTDNLek43cWkxYklmUVVKVHZ2SnRlU3hoRmJ1OTJ3WVBNZXJLYjlORWFZUjJDSDVfVEhZUjZzSmFFUzBrSTdzSHBqYUNTeEZGeHN3LWpOWEZadnlPS29xbndpZ3h1Z3AxMHE4N1dORWpWRzY3SA?oc=5",
-      "image": "",
-      "reflection": {
-        "verse_text": "Seek peace and pursue it.",
-        "verse_reference": "Psalm 34:14",
-        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
-      }
-    },
-    {
-      "id": "live-16",
-      "category": "Peace",
-      "headline": "Leisure and Peace - The Imaginative Conservative",
-      "summary": "Latest report from The Imaginative Conservative.",
-      "source_line": "LIVE • The Imaginative Conservative • Sat, 19 Dec 2026 18:13:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMk9xNEdqazFFaU4wS20zczFVdU5VWmVnRHEzWFBMLS1xMTBaaW9ZWTFCSmFiQVY1S291TjlMbV9abHQ4TnVjUTQweFctZnBGTV9jeXJLZWVINFV5SWRvclQ3ci1QVlZiaWd6Yk9oYlNvWWNfb3BUZ0x0eTY2elZxQ3Byaw?oc=5",
-      "image": "",
-      "reflection": {
-        "verse_text": "Seek peace and pursue it.",
-        "verse_reference": "Psalm 34:14",
-        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
-      }
-    },
-    {
-      "id": "live-17",
-      "category": "Peace",
-      "headline": "Exclusive | The tussle over a text: behind the China-US-Russia peace declaration - South China Morning Post",
-      "summary": "Latest report from South China Morning Post.",
-      "source_line": "LIVE • South China Morning Post • Thu, 17 Dec 2026 15:00:14 GMT",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTi0xMTI1UUQzdlJtM0hseFNlRnpuVmRObjVPamgxN3NYc013WHRxT2FwbkV4QnBkUHN5VEJaS2RLMUlXYVFjZzFLNUx1WGxxcVlrV29lRFhmOThaOEpPaThxVU5hTzNrQlZ5ZXJIc1VVUXBGemJoSWRTcFN2Wk1wMlpHWkJ6TkJUckVZTUF1Y1VFSzFYV3liOU9BcE1sSDhhUEY1UlhhR1hBaExmcmJCc2pTYnlwUdIBtgFBVV95cUxNTWNJVmp6NzUycVVMZ0tmbEtwZDh6ZlM4VXkyc0tyaW0taVIweXVtT0NOWm5SMVJIWU5seHdZb3FFcjRrMTBVMC12b3Q2Wkp1XzBSbFJvSTBIdnI1TnZ2cEdFRUFkcHRaakR0N095Y1NOakRMbHdLNm4tbFd5VUY4azA4UGFDclhJQlNZcWluVVpiMUhVOGt1b3FOTnlPY3Fhc3h2TXlxcTNCU29VbkJQX2ZkRXlydw?oc=5",
-      "image": "",
-      "reflection": {
-        "verse_text": "Seek peace and pursue it.",
-        "verse_reference": "Psalm 34:14",
-        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
-      }
-    },
-    {
       "id": "live-18",
+      "category": "Peace",
+      "headline": "Replay: Home - 2026 Hurricanes vs Grande Peace | Dec 19 @ 1 PM - FloHockey",
+      "summary": "Latest report from FloHockey.",
+      "source_line": "LIVE • FloHockey • Sat, 19 Dec 2026 19:38:53 GMT",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZXNERWVfNDFabG0xTThwNXZYekpzVk5oUU1UZTc1RmhqV3VPUnBOMzNsenpzUVhTRTR0NWRGY2JFYmU1S3lKNFlHZEdMZWU0cnpTNVVrRzdtYi0ycURPc0ZTT0NZRUVSbk53TTdUbGJ3UzZpdVI2TEhWNDBKQTktbWpwb1ZkdXhwanJYZTVfZnBmY1hKd21UWmlkUQ?oc=5",
+      "image": "",
+      "reflection": {
+        "verse_text": "Seek peace and pursue it.",
+        "verse_reference": "Psalm 34:14",
+        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
+      }
+    },
+    {
+      "id": "live-19",
       "category": "Peace",
       "headline": "Pope’s World Peace Day Message: Politics must disarm technology to serve peace - Vatican News",
       "summary": "Latest report from Vatican News.",
@@ -254,7 +268,7 @@
       }
     },
     {
-      "id": "live-19",
+      "id": "live-20",
       "category": "Peace",
       "headline": "Japan’s Commitment to Peace, Human Security Enriches United Nations, Secretary-General Says, Marking 70 Years of Cooperation - UN Meetings Coverage and Press Releases",
       "summary": "Latest report from UN Meetings Coverage and Press Releases.",
@@ -268,25 +282,11 @@
       }
     },
     {
-      "id": "live-20",
-      "category": "Peace",
-      "headline": "Trump saying Ukraine doesn't want peace deal is 'nonsense', Zelensky says - BBC",
-      "summary": "Latest report from BBC.",
-      "source_line": "LIVE • BBC • Thu, 17 Dec 2026 14:55:05 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnM2VMUDBGQUFDQVQxZ3ZrRWJBTmYySzNMN2JzRVJLclQxLU1IamR3R0k3WFV1eG50VGpRQ1NWbnJMV1doNVdnMXMtZWhqcFJFY09yb0UxTXNLUGM?oc=5",
-      "image": "",
-      "reflection": {
-        "verse_text": "Seek peace and pursue it.",
-        "verse_reference": "Psalm 34:14",
-        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
-      }
-    },
-    {
       "id": "live-21",
       "category": "World News",
-      "headline": "French cities ramp up defences on concern new unrest could disrupt Christmas shopping - Reuters",
+      "headline": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush - Reuters",
       "summary": "Latest report from Reuters.",
-      "source_line": "LIVE • Reuters • Sat, 19 Dec 2026 16:50:09 GMT",
+      "source_line": "LIVE • Reuters • Sat, 19 Dec 2026 19:26:20 GMT",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ01Rd05qV2Z0b2hmd2ZzMUdTX284STJVTzBGRmhkTFhSMmR1ekJELUozS1VhdC1pZzFvQmJxR2JNY2ZiWGczVTE5a2lpM0cxWlJaOTc2LUFrd0YzNnpZUmdydVlmY2Y5b0xHMkNHeHJUUEprSm52SE9WZ1ZYU180TlJjYnVlcEpDN0ZPemZ0U1dGOFBOTnpLOW01azBIVkhxLXhsRjN2R0N4Z0dkSE9rb2RXMEVRSWVSN1lLaGlHYw?oc=5",
       "image": "",
       "reflection": {
@@ -298,10 +298,10 @@
     {
       "id": "live-22",
       "category": "World News",
-      "headline": "Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti - The New York Times",
-      "summary": "Latest report from The New York Times.",
-      "source_line": "LIVE • The New York Times • Sat, 19 Dec 2026 17:26:27 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSTM0TlhmeGxodFk1UTFFY0Ryd0RBTmlETGlndmsyNGw0bWpfV0EwcVlEZUFqZXlQbGxXMElYZkZyOWRLd3JuTlo4VEJTNXRzZFJKRnNrNG1MX2pady1QX0g4YkdGMGR3VUc5Yk1oZFN6NnpXZkdIZWlmbU5ibjhlaHJDS2VOUnBrLVBj?oc=5",
+      "headline": "Out of office, Netanyahu takes the campaign against Eisenkot’s new government to the streets - CNN",
+      "summary": "Latest report from CNN.",
+      "source_line": "LIVE • CNN • Sat, 19 Dec 2026 20:07:14 GMT",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSk1SbXdHTmZFVXUyeG13TlR4MFlUZ3MzZUJJam0xTVA5eW01QXlDTjNiZk1DUGpubm9SQS1MS1Y5eHl6a1ZzcTNiOXJQWGVRdkI1TUZ0dllhRUdGZUZLNy1VSC1aWTRjWFQySWRyaE5TOEVDTXZnQkE3NV96TXRMb3lxLU5tc3piS2FHMjNQUTY?oc=5",
       "image": "",
       "reflection": {
         "verse_text": "Seek peace and pursue it.",
@@ -312,10 +312,10 @@
     {
       "id": "live-23",
       "category": "World News",
-      "headline": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions - The New York Times",
+      "headline": "Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti - The New York Times",
       "summary": "Latest report from The New York Times.",
-      "source_line": "LIVE • The New York Times • Sat, 19 Dec 2026 18:39:05 GMT",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVnZYaVAxR3NJM1prWlQ5Z3BlbXVINDdiNEZ4V3hQZkZCd1pnVHFmQ2Q1bGNkUV9KWVlNMms1dzF2WHBSSm5fNzRHOU92SjFfQlFrWGFQcjJvY0lGSkpHVkJsdlFPVXlHRmZsN3RpRF9NX2F0TldjX25rOGNoSUs1bTZMR0IxdmZ1OVhvM0FldEltOWVwTUJVWg?oc=5",
+      "source_line": "LIVE • The New York Times • Sat, 19 Dec 2026 18:17:53 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSTM0TlhmeGxodFk1UTFFY0Ryd0RBTmlETGlndmsyNGw0bWpfV0EwcVlEZUFqZXlQbGxXMElYZkZyOWRLd3JuTlo4VEJTNXRzZFJKRnNrNG1MX2pady1QX0g4YkdGMGR3VUc5Yk1oZFN6NnpXZkdIZWlmbU5ibjhlaHJDS2VOUnBrLVBj?oc=5",
       "image": "",
       "reflection": {
         "verse_text": "Seek peace and pursue it.",
@@ -326,10 +326,10 @@
     {
       "id": "live-24",
       "category": "World News",
-      "headline": "Ukraine charges suspect in Kyiv car bomb that killed a military commander - AP News",
+      "headline": "Serbia to seek international help for probe into blasts at an explosives factory - AP News",
       "summary": "Latest report from AP News.",
-      "source_line": "LIVE • AP News • Sat, 19 Dec 2026 17:07:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNekJCOGpLanE4ajZORzRvdVdCaTE5Z1RTN0c1NlZVbHN3UjdQempqTzdKak9LQVB1NkpCTEdxN1hIQm5VbmZhMmE2QTV1SmV0LTFFUWJJSDJoYVFWeU5iR01Eb2E4LWNmajZTNG81SlVKM25WdzlhZHJoRFVudDM3UHF2MTZvTjRIMjRPTWZQNGhJbDJCT3c?oc=5",
+      "source_line": "LIVE • AP News • Sat, 19 Dec 2026 18:44:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdGgxVjJWOVBISEdPNVhJeDFVcE1XRVVMMkgzb1JfX19iamFQajhHS1hhTmVnTVZLbUljUFdoMWNBME5YS1hwV0QwUnNLaVBjWnR2cXFaZUZSa1dvbE92RUpyM1Y3Q05wUW5jQjFBbS0tX3F1LWsxaFd5TDFFSEJNVTdxSEZ4bkdwMnVaQTFFVTY4dGwyT2xQNTVPdWZxNEN3am1kQzVCVERyVWZjbkR3Zjd1bF8zdzVG?oc=5",
       "image": "",
       "reflection": {
         "verse_text": "Seek peace and pursue it.",
@@ -340,10 +340,10 @@
     {
       "id": "live-25",
       "category": "World News",
-      "headline": "As in-laws take their property, these widows have no time to mourn - NPR",
-      "summary": "Latest report from NPR.",
-      "source_line": "LIVE • NPR • Sat, 19 Dec 2026 11:58:09 GMT",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1BU1Q5aG1RcHNpTV9XTlgzb3ZmMU45SVhTQi1TSnFMbFRVWWVHUFZYNGswT1dJQlY3X3dURVlyYkJxblR2VzR4Q2NJQU9KTmxUOEJ4ek1Bb1NzM0NVMmREZlZIWkU3MklRWFAzelo1Y0ZEZw?oc=5",
+      "headline": "5 killed, scores hurt after Bangladesh security forces clash with supporters of ex-leader Hasina - AP News",
+      "summary": "Latest report from AP News.",
+      "source_line": "LIVE • AP News • Sat, 19 Dec 2026 16:15:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTzl1ODhIVTh1cE9aMW5QbmxseWpKM3pMZE4tcU9rUVhHWnkxbDh2ZkhsaWVrcG1semJyQWNpRmo3MF9MOGEtLWR2dFVNN2NXaGF5dURqLUd3SjRDb0htdUV2Sk5FTDJyZnEtX2UzSGhLQnA5RWUyeXQ3S0xPa2ktWTFMVmFJUUJrVHVodEkzQmswd3J0NUNLNEZnQQ?oc=5",
       "image": "",
       "reflection": {
         "verse_text": "Seek peace and pursue it.",
@@ -354,10 +354,10 @@
     {
       "id": "live-26",
       "category": "World News",
-      "headline": "5 killed, scores hurt after Bangladesh security forces clash with supporters of ex-leader Hasina - AP News",
-      "summary": "Latest report from AP News.",
-      "source_line": "LIVE • AP News • Sat, 19 Dec 2026 16:15:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTzl1ODhIVTh1cE9aMW5QbmxseWpKM3pMZE4tcU9rUVhHWnkxbDh2ZkhsaWVrcG1semJyQWNpRmo3MF9MOGEtLWR2dFVNN2NXaGF5dURqLUd3SjRDb0htdUV2Sk5FTDJyZnEtX2UzSGhLQnA5RWUyeXQ3S0xPa2ktWTFMVmFJUUJrVHVodEkzQmswd3J0NUNLNEZnQQ?oc=5",
+      "headline": "Maps Show Difference Between Putin’s Land Gain Claims And Reality - Newsweek",
+      "summary": "Latest report from Newsweek.",
+      "source_line": "LIVE • Newsweek • Fri, 18 Dec 2026 15:28:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcEdtY1UyMWw5QV9PbzBSWWVlVm00UEpIRDlrcElUQVpRZ2kwMm1PbVFXRUNucVpxZUlCZlRHTEdHdGlRQkhZMFEtRFIxSDZ5U0FZZ3IwT3phbUs5Rm01dHN4S0ZnRkRoNG4xZVRQSndDSjRVOThSS2xBNVBEZzQ4RlNLXzRBUDRPTjlyUHVkNGxPVkVwMUpSNQ?oc=5",
       "image": "",
       "reflection": {
         "verse_text": "Seek peace and pursue it.",
@@ -382,10 +382,10 @@
     {
       "id": "live-28",
       "category": "World News",
-      "headline": "By Bringing Their Ancestors Home, Naga Tribes Hope to Find Healing - The New York Times",
-      "summary": "Latest report from The New York Times.",
-      "source_line": "LIVE • The New York Times • Sat, 19 Dec 2026 15:37:06 GMT",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTy1LbzE2TXo0ZlJYSkJ0dEsyMVpUTUdab3VQSlVoWWxtb2pENy02OE9HZzdZMjg1RExvLXZYRnctTk1UTlhIRHB6anY1QUZyemxxTXdjUHN4bHI5eEpPNzhBNDlhU25DNXRyN1lGWXBxNXBxdmhkdFVUd0NwRXNPWjZHQ2lVb1ppUGNHLXpHTWdIeUNIZG1QMEpHbw?oc=5",
+      "headline": "As in-laws take their property, these widows have no time to mourn - NPR",
+      "summary": "Latest report from NPR.",
+      "source_line": "LIVE • NPR • Sat, 19 Dec 2026 11:58:09 GMT",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1BU1Q5aG1RcHNpTV9XTlgzb3ZmMU45SVhTQi1TSnFMbFRVWWVHUFZYNGswT1dJQlY3X3dURVlyYkJxblR2VzR4Q2NJQU9KTmxUOEJ4ek1Bb1NzM0NVMmREZlZIWkU3MklRWFAzelo1Y0ZEZw?oc=5",
       "image": "",
       "reflection": {
         "verse_text": "Seek peace and pursue it.",
@@ -395,34 +395,6 @@
     },
     {
       "id": "live-29",
-      "category": "World News",
-      "headline": "French government passes 2027 budget after surviving all no-confidence votes - France 24",
-      "summary": "Latest report from France 24.",
-      "source_line": "LIVE • France 24 • Fri, 18 Dec 2026 20:50:07 GMT",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPV1NhYS1IM1Q3YXAwMlJ3bml5QWc4VlEwYjNqUzFZUGg4aWdmMjVuQ3R4UUozTXRmaThxWGdyOUZ6NllWekdKWG5jQ3lrdHJub0I2dElnSFFHME5qeUk4Mi1lemdVbW81NTg0eHdQbWNpSkFiODNkcXZjS1Awb2g3YTI3Z3lGTnRYSTFSMnF5dk1MZXBmRE4wblhhYUlTQlhSWGRYdnVZTkU0NVFLWXoyQzVHdnJYSURXSlBCYg?oc=5",
-      "image": "",
-      "reflection": {
-        "verse_text": "Seek peace and pursue it.",
-        "verse_reference": "Psalm 34:14",
-        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
-      }
-    },
-    {
-      "id": "live-30",
-      "category": "World News",
-      "headline": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia - Reuters",
-      "summary": "Latest report from Reuters.",
-      "source_line": "LIVE • Reuters • Fri, 18 Dec 2026 21:33:27 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUW5wRElJS0ZhZ2RVMjVEdThDZVhKY2JybUxoTjBnRUZXcVFYYWRsSlB2YTZCay10TW0zaVZHN08zUlZxcDYzRVdoYnpRNGRzR3RxT2dFaFJnRlpKc1A5ZjdjLU9xZWRBNXo0alUxNll1MjRmZVRkaVVDV1lkTjlkcjVIcjFwcVdzcWtpb1hvcVZjZGJJSWJmOHZhNDlhSkxqRndfVXZ6Y2pPSlJ1aE43OS1WT0xnbVVxVUswOUc4c0Nudw?oc=5",
-      "image": "",
-      "reflection": {
-        "verse_text": "Seek peace and pursue it.",
-        "verse_reference": "Psalm 34:14",
-        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
-      }
-    },
-    {
-      "id": "live-31",
       "category": "World News",
       "headline": "Iran widens maritime war beyond Strait of Hormuz, targeting ships at anchor - New York Post",
       "summary": "Latest report from New York Post.",
@@ -436,12 +408,26 @@
       }
     },
     {
-      "id": "live-32",
+      "id": "live-30",
       "category": "World News",
-      "headline": "US hits online extremist group Maniac Murder Cult with foreign terrorist designation - AP News",
+      "headline": "US brands nihilist Manic Murder Cult as foreign terrorist organization - The Guardian",
+      "summary": "Latest report from The Guardian.",
+      "source_line": "LIVE • The Guardian • Fri, 18 Dec 2026 19:17:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZDVrbU9DbWo1dk01bjZVWGc1bFg3TGx6YTRheVROMmkzbmZaTndhVmQxeGRUazNvVXN2bm80MzYzQUwwdW1DSkZ1U2YydlRGMWZPSzRSeG1MZ1Z4b3oxNk1kMWYyWEVoRmhDRTJYelluNzdsNlBhcVAzY2htY1BKTlZsQ1R1OE1ET2hmSmtnTUhScjBHSkJwbVE3RXA?oc=5",
+      "image": "",
+      "reflection": {
+        "verse_text": "Seek peace and pursue it.",
+        "verse_reference": "Psalm 34:14",
+        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
+      }
+    },
+    {
+      "id": "live-31",
+      "category": "World News",
+      "headline": "Ukraine charges a suspect in the Kyiv car bomb that killed a military commander - AP News",
       "summary": "Latest report from AP News.",
-      "source_line": "LIVE • AP News • Fri, 18 Dec 2026 19:55:11 GMT",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeEF0ZV9tci13T1RwQ0ZwbGlPMUhrU2d3eGk2bnk5aWhrYW5GMkpzLV9VdG1POVJXV1BaMFlPUkNiSU1LN3BQdkFFcGhTbVNibG83U1lxSFZZX1RTZW5HLXpfMTk2eXZxYUtGNDUtaGlfVG1Ed2lwZWpDZWluTDhBU2szaGJHRnZBNjhzTEYwUk01VEt5YU1kLVp2ZEg0NFNUNDdCZDA0bG9sM2pjdDh6SkstX29WVDh6bHVxOVln?oc=5",
+      "source_line": "LIVE • AP News • Sat, 19 Dec 2026 17:07:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNekJCOGpLanE4ajZORzRvdVdCaTE5Z1RTN0c1NlZVbHN3UjdQempqTzdKak9LQVB1NkpCTEdxN1hIQm5VbmZhMmE2QTV1SmV0LTFFUWJJSDJoYVFWeU5iR01Eb2E4LWNmajZTNG81SlVKM25WdzlhZHJoRFVudDM3UHF2MTZvTjRIMjRPTWZQNGhJbDJCT3c?oc=5",
       "image": "",
       "reflection": {
         "verse_text": "Seek peace and pursue it.",
@@ -450,49 +436,7 @@
       }
     },
     {
-      "id": "live-33",
-      "category": "World News",
-      "headline": "On Christmas visit to Gaza, Catholic leader finds flooded tents and people ‘in need of everything’ - NBC News",
-      "summary": "Latest report from NBC News.",
-      "source_line": "LIVE • NBC News • Sat, 19 Dec 2026 13:17:43 GMT",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZmFNeUlhc1EyWU9QTzlYYkhncHE0aEg3emVjVE96Um01UXplUFJXelVZTUxjM2dnZ3pUTGVMRWhDbEsyTUFOdWEtSEtmVmdCbDctYk1QeGlCVzd4SUFpaFZuUEtoRFdpemNWMHZQVWdQZS05b25YN0hfa1Fkb0lzdURTd0wzRS1ZSWhhNmZZRVpENkNINTdRa3RTOEZ1MkxhSzhkRUZ4WkhSZjhkUFZxbS1ydlN3Vnc?oc=5",
-      "image": "",
-      "reflection": {
-        "verse_text": "Seek peace and pursue it.",
-        "verse_reference": "Psalm 34:14",
-        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
-      }
-    },
-    {
-      "id": "live-34",
-      "category": "World News",
-      "headline": "Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers - Al Jazeera",
-      "summary": "Latest report from Al Jazeera.",
-      "source_line": "LIVE • Al Jazeera • Sat, 19 Dec 2026 12:50:16 GMT",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTzJiZlVFakpfdi1CZmh3bGpycGR0SlFXeGw4QlZtclVGMXAzMUJRU0p5aW1Ra0NYekdrVl9jeU45d25ja3hXTU9Zck5yczVPV2ltYmNzb09LRTdDaEcyTnZUMFpBRm56M2VFRlJ3b2lWNWt5Y0U0YXBHc2dlcG5KTzRFRXNBOVBaQU5CckljWFI4dFh5UmJIY1Z4M01WYnd6UVB6WkJabEwxWWNRVFo3UjZfUDDSAboBQVVfeXFMTnBYMEI2aUZkcmI5Tk0wWVAzbWJMTWJpVl9NdnJsVlNuZDBsMXcxRWZ1U0N0dWJqS08xRnpVcW9JY0NpdlJna1IwQXNwWnU1YnZqTW1BSFRMLXZWci1MZzlQZUIyUTh3NkZ1X19xcXpYRXcyWXdHNnNjUEF6YnFQQnQ2OXExYUJET0VFV3MySGZLRGczcWNXLWJ0aXYwcUJqMW9mNTQzUXdpc3FUSElwdlpTenFDRGFJT2RR?oc=5",
-      "image": "",
-      "reflection": {
-        "verse_text": "Seek peace and pursue it.",
-        "verse_reference": "Psalm 34:14",
-        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
-      }
-    },
-    {
-      "id": "live-35",
-      "category": "World News",
-      "headline": "Putin’s Vast Overstatements About Russia’s Gains in Ukraine War - The New York Times",
-      "summary": "Latest report from The New York Times.",
-      "source_line": "LIVE • The New York Times • Sat, 19 Dec 2026 10:01:38 GMT",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQX2tGZTJwZHhXUHIzUFR5NEFIV1dkQUlob2RRNFdEVEJabjQ4T3hoSGFBN2dYbTNvQ2k4azh4c2s0UjNHSkxUQUFCRllEalloMVA3VjBzZFN3akFmc2RPN3BQcUZnd1RZaUx0NTFtTFVkdXQ3c2J3NzQ0d2swNy1MLU5GQ2NrU3FEQ0N1T1pwdHB0SVhsVEI3Tk1hQ1pMT0kybjRybC1vSQ?oc=5",
-      "image": "",
-      "reflection": {
-        "verse_text": "Seek peace and pursue it.",
-        "verse_reference": "Psalm 34:14",
-        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
-      }
-    },
-    {
-      "id": "live-36",
+      "id": "live-32",
       "category": "World News",
       "headline": "Japan approves sweeping overhaul of its security policy - The Japan Times",
       "summary": "Latest report from The Japan Times.",
@@ -506,7 +450,35 @@
       }
     },
     {
-      "id": "live-37",
+      "id": "live-33",
+      "category": "World News",
+      "headline": "Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers - Al Jazeera",
+      "summary": "Latest report from Al Jazeera.",
+      "source_line": "LIVE • Al Jazeera • Sat, 19 Dec 2026 12:50:16 GMT",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTzJiZlVFakpfdi1CZmh3bGpycGR0SlFXeGw4QlZtclVGMXAzMUJRU0p5aW1Ra0NYekdrVl9jeU45d25ja3hXTU9Zck5yczVPV2ltYmNzb09LRTdDaEcyTnZUMFpBRm56M2VFRlJ3b2lWNWt5Y0U0YXBHc2dlcG5KTzRFRXNBOVBaQU5CckljWFI4dFh5UmJIY1Z4M01WYnd6UVB6WkJabEwxWWNRVFo3UjZfUDDSAboBQVVfeXFMTnBYMEI2aUZkcmI5Tk0wWVAzbWJMTWJpVl9NdnJsVlNuZDBsMXcxRWZ1U0N0dWJqS08xRnpVcW9JY0NpdlJna1IwQXNwWnU1YnZqTW1BSFRMLXZWci1MZzlQZUIyUTh3NkZ1X19xcXpYRXcyWXdHNnNjUEF6YnFQQnQ2OXExYUJET0VFV3MySGZLRGczcWNXLWJ0aXYwcUJqMW9mNTQzUXdpc3FUSElwdlpTenFDRGFJT2RR?oc=5",
+      "image": "",
+      "reflection": {
+        "verse_text": "Seek peace and pursue it.",
+        "verse_reference": "Psalm 34:14",
+        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
+      }
+    },
+    {
+      "id": "live-34",
+      "category": "World News",
+      "headline": "On Christmas visit to Gaza, Catholic leader finds flooded tents and people ‘in need of everything’ - NBC News",
+      "summary": "Latest report from NBC News.",
+      "source_line": "LIVE • NBC News • Sat, 19 Dec 2026 13:17:43 GMT",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZmFNeUlhc1EyWU9QTzlYYkhncHE0aEg3emVjVE96Um01UXplUFJXelVZTUxjM2dnZ3pUTGVMRWhDbEsyTUFOdWEtSEtmVmdCbDctYk1QeGlCVzd4SUFpaFZuUEtoRFdpemNWMHZQVWdQZS05b25YN0hfa1Fkb0lzdURTd0wzRS1ZSWhhNmZZRVpENkNINTdRa3RTOEZ1MkxhSzhkRUZ4WkhSZjhkUFZxbS1ydlN3Vnc?oc=5",
+      "image": "",
+      "reflection": {
+        "verse_text": "Seek peace and pursue it.",
+        "verse_reference": "Psalm 34:14",
+        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
+      }
+    },
+    {
+      "id": "live-35",
       "category": "World News",
       "headline": "U.N. chief António Guterres bids farewell 'deeply troubled by the state of our world' - NPR",
       "summary": "Latest report from NPR.",
@@ -520,7 +492,7 @@
       }
     },
     {
-      "id": "live-38",
+      "id": "live-36",
       "category": "World News",
       "headline": "Three ships hit by drones off Romania’s Black Sea coast - POLITICO.eu",
       "summary": "Latest report from POLITICO.eu.",
@@ -534,7 +506,7 @@
       }
     },
     {
-      "id": "live-39",
+      "id": "live-37",
       "category": "World News",
       "headline": "Russia is preparing for war with Nato, Estonian defence minister claims - The Independent",
       "summary": "Latest report from The Independent.",
@@ -548,12 +520,40 @@
       }
     },
     {
-      "id": "live-40",
+      "id": "live-38",
+      "category": "World News",
+      "headline": "Sweden's immigration U-turn yields results after decades of open-door policies - Fox News",
+      "summary": "Latest report from Fox News.",
+      "source_line": "LIVE • Fox News • Sat, 19 Dec 2026 18:41:02 GMT",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSnBYZUllMjMtc25tWElIUTRYOTY1NktKQV9COWs5T1FKN01QSXhlWnROR293cEZZX0ZYLVVKMmNLOW1DSUNrUjdMSUo3ekNRdGpWRGY2OS0wcUFNMDljX21IQ2ZJQVRzWFpIaDhIb1Btdi0yaTZpSVQyS1MteENEbWFOT3VuQWJyU1pkcDVQaHFhZjh3dEdKN2xYVHpyTm04Y0VpLUszUdIBrAFBVV95cUxQZmxFR2pqOXdiTnJxcm4zUDF2cURoNXVBVkY4MnJEUTNjS19sc1RRQlQ4alRFRHdHMUNScUlrYVpLQzZ4RUdXVklVTHgyOFgtUEpPVGZPMlNTY21EVXpqWjJra0lwVlVtY0o2dnFOQ2Z6S2lxMUMtT3psaUF1SXJHTFhXU2tfRUtodDZERFV5bnF1UDhTZTcyT2QwX2RRVy1YOE5lR1VnUkROSnFH?oc=5",
+      "image": "",
+      "reflection": {
+        "verse_text": "Seek peace and pursue it.",
+        "verse_reference": "Psalm 34:14",
+        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
+      }
+    },
+    {
+      "id": "live-39",
       "category": "World News",
       "headline": "UN approves conditions for the drawdown of the nearly 50-year peacekeeping force in Lebanon - AP News",
       "summary": "Latest report from AP News.",
       "source_line": "LIVE • AP News • Fri, 18 Dec 2026 23:42:00 GMT",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcC1SSDh3dGE3Nm1uTldwejA5eTYteGJUR01rdjJYX19kTTlQbTV5VXNCd3JVbmUwbUthTDZyX3NWYUtZT215RkRlWHFqU0h1RXpjVmdfSWdNdVR2bFZ1V2sxT29mdmp6ako4MnA5VjVQMk9aVFVjakJsNlNwMnFMTnc4cDc4UHpubmNOWlJLakk3UWlWMkltTi0xeklWLWREYkd0WFUwVkNCQ18zemllOG1lOUF2b1Z6OU92Tw?oc=5",
+      "image": "",
+      "reflection": {
+        "verse_text": "Seek peace and pursue it.",
+        "verse_reference": "Psalm 34:14",
+        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
+      }
+    },
+    {
+      "id": "live-40",
+      "category": "World News",
+      "headline": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia - Reuters",
+      "summary": "Latest report from Reuters.",
+      "source_line": "LIVE • Reuters • Fri, 18 Dec 2026 21:33:27 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUW5wRElJS0ZhZ2RVMjVEdThDZVhKY2JybUxoTjBnRUZXcVFYYWRsSlB2YTZCay10TW0zaVZHN08zUlZxcDYzRVdoYnpRNGRzR3RxT2dFaFJnRlpKc1A5ZjdjLU9xZWRBNXo0alUxNll1MjRmZVRkaVVDV1lkTjlkcjVIcjFwcVdzcWtpb1hvcVZjZGJJSWJmOHZhNDlhSkxqRndfVXZ6Y2pPSlJ1aE43OS1WT0xnbVVxVUswOUc4c0Nudw?oc=5",
       "image": "",
       "reflection": {
         "verse_text": "Seek peace and pursue it.",
@@ -578,10 +578,10 @@
     {
       "id": "live-42",
       "category": "New York",
-      "headline": "ABC7 New York 24/7 Eyewitness News Stream - ABC7 New York",
-      "summary": "Latest report from ABC7 New York.",
-      "source_line": "LIVE • ABC7 New York • Sat, 19 Dec 2026 18:44:08 GMT",
-      "url": "https://news.google.com/rss/articles/CBMipg5BVV95cUxOUHpoSzFUcFh0Z3pmY1IyWmswUWN5QnJfM0xCcnNvVUVTdk16elpqYnB0QnpPVEVqS3dESGpBRTVfLWMxdU85NmNEbU5Yc29BTDFZQkFwc3ltS3JnUFRobVNkVVJ5UEV1Q2RkSlEza3NQUmtMNkltWXFvRVotUXlYYmd3ckV3MFVFWnpUTDVZS3NOU1VzSGZZVzdhZ01maDR1TFpraU1rUzdXdFNheDJRNm9FNm5nMU5GSnkwQmpLWFRfUVpBZnJnRWQ0X21HYXdiZEdLdkxFTUFSUVl3anVyQVdvcThwTENyTHJHRDBMYk9DVXlBZHRqMllROVRwT2tUY01sQU1uZEVSQ3BtU0l4TW5uZmR2T3IzWHltTlhOUlFzVnFSaXM5SVE2dDJLWFRwdldMRFBRQlk2ZGlQdU9wVHV4LWV6ZmZBcE4zUUJ3UGZMV2JHeDhrOFBoV3RYeFIwZkhjT0RFWG0tNGhMZllZS2dWX0gtUEJ1UWRoVkh4RG9WdkpqbXBYU3FlYmpMRExSTkFzX1YzWVpOWUNOdTVKQnZvdDhVN1NsdG5yVDl1QlNSLUtYU2VWRjY3aGVPQXg2LTJoczdBN0dhVkJHbjlDTko4S0JBUTVXTjR4WE9UdFprRDl3YnJDSUJ4UWRfcHNFd2N6UDgzektJbnVrem9BNHh0a29FczZYTENsbEhnajVybUg2UV9VX1N2X1lGa3ZoTndPMlhnbEtfWHh0bVE1OEw5RXBDZXJybnh0MHpsRjZBS0QtaVlNU3IyQ0ppc1JMNDJvdzZwdGJvNGNCZ0g4eUFVMzJpMzF6UGlsOG9nWXN4eWRFOVJhbVk3cWRMN2htUmlUY2hucjB6M2ZQY0ZHRC1RcXEyT2VhX214eDllZjlxYXh0bDVTWlR2M3gxakt4alY4MUx3NFJsdEVYZTJmbGZHTWs5STVkRnRwbzRaWVE4aDFOemthU3lFZ0ZvM3VKNldSeEFXN0NRZy1hbUZfUy1sNDdXdkttX2lEVC1VNEZUV3l6Um4wOS1Ha0Z3ell5V0piVWY0RVl0c2J1QS1fc1RjUno5ck1zS195VmlfQVhkd0RiWi1DUUhwa09UN2t4ZlJjRDNCcmVXN1dmbEFCX1dWazU2TFVzNXFUOVFlRTlVdHp0aTJwNUpSUWFuVlREQmF4SEtPUkF3eGl1OWRXZTBRYWVxYlUwa1FldTVfVExFVjRhUW1weVFjSjh0RS1oWExmakkxbGR1SDRIaExqXzd3VkFuQ0hVR01wMElxa3ltekRMaGc0RVdjdHl6UUlfSmc0YVhPZF9DN3RyMDl5UEpETFFDb20wdXdjWFd6a0pyVjcxdjZ4QVlXLTZnaC13UGhQUjBWTlMtakp2VWtDak5TUFhrVDJRcjB2WFYweXdYeVdKdGtNYzE1X0FXT2hzQVhGdUJxT19iQWVfZkVZbTR3R0tpbnVXdndUYjNvdW1wR2tiNTlveTMzcEo0OVFnYmhVQmNyS2JhTzhaeWlCcVNoMkFNUzNmdjlQUndreVNnODhFcHJGQ0ZiOEoybTVnbHl3X1VxeHdjMVRZZ2I3bWoxWnNVeEU0YVh3NFgtLVdOdmszZUMxdGNKU0VfSnNZWGFuYkNxSjZjaUlmNmlXWmNESjBlUi15c1JCOUFZMXg2WXBrV0ZENDJJdHJ2ZTFFZEZEbHE5T0FPMDFTcDhOODRVYVFwTml0Q1Bsd2FhTzk0czNiNXJ4TlplSDZucGxEOTlreDJFUDVMQ3J2UGNzc29ZQ2JaUC1Wajd1UFh0ZmhwMDJYNFRKclZkVElXTnFCRUxPRndjU0dYZlYtOW1LY3Rsdmp5RUZUMFFJX09kaVJ1RVZBanhnWmJZQnB5NlZXQU8zYkNTSUZ2azVXQlRtX0ZJdHFycmtfaWpBZTVSVzBieF81WUZWNFJkakhPTHc3QTM3SEFsVnpPSjZESktuZXRUeldlaTlRV01tLU5aSkxMZlNsVmJtdDBZTWhIZlBLSHRsUlV5Qi11cldBa0tUczlLeDI2SXBTUS1DSVV0emFhQWM0dDQ0VHNrSFI3YnBuMEw2TW85UGdLM2NESjREZzhaVjUzS1RoaGxlMTdhYUw4TWNUZjBqcWlNOXZZWmtNWDlqNUNuMHkzbkhPQkJWSjdHOW40UjdEVEtmcDVhUmJhcjFBMzlGcUlDbkNjbEpmR3RkTWNDYWlYX3dVX2RGMHBSX2lqNm01djFsWkxWMmhfUVpBUE50dG1zQ3JJYld2TDNlSEZRbGZEQkFiR0dTNXlNOUc4OHRMMHhweXVXN0UycVRkQUh0alNoT3VuSk9vTjFVY1I1V1F3UWVkVjZia2ZMY2NlcDV2a25jVDRqTFhEdDViMmVHTmVXM1JBNnhZM241QktudzAzWU5neXgzdTkxdWFwZ2huMlowUFZzV083Sy1TT1E?oc=5",
+      "headline": "Vance Is Jeered During Speech at Conservative Conference - The New York Times",
+      "summary": "Latest report from The New York Times.",
+      "source_line": "LIVE • The New York Times • Sat, 19 Dec 2026 21:28:49 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVlltNjd1bG53T0JSRG9EbFJkRl9yQ3RSSzJhVVJqZUdlQlBERUtfa1lPUlNGTEhhV0dSa1FkTExpOFVqSHNqaWNmVndGR3J0RHFLRktzR2JKNXFnaGRQR202SkhRSXVKUUhwX1Z4U3ZnaHZtSVFBZmVXdU0zLU5HVm5DS1FZYmZ3aWxVUERlVmxxLUMzM20wYmNFbzVIeG5ONGww?oc=5",
       "image": "",
       "reflection": {
         "verse_text": "Seek peace and pursue it.",
@@ -592,10 +592,10 @@
     {
       "id": "live-43",
       "category": "New York",
-      "headline": "Jennifer Beals slept in a New York park before landing her 'Flashdance' breakout role - Fox News",
-      "summary": "Latest report from Fox News.",
-      "source_line": "LIVE • Fox News • Sat, 19 Dec 2026 19:00:03 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUWNZLUQxNHNIbUlEYUdwT2UwTDNGUDYwZ0U3MTdyaVgyNktBQWNESEhWRUd3azcyS0xHZ3NsX2ZEckJ6b1VLSTFxaXd1bnQ4ckM1aTdQOW9hZHdoZUhaT1dEN0pYWWw5UzNwWjZqdWJURXc0a0NvQUxFc1NWQ0FjaEVEYk1WY3VrWnhYYzUxU1ZDQXZWd1FwUDBIME80d0NkdGJ1MzgxS0Y?oc=5",
+      "headline": "Santa Claus gets a lift from FDNY at NYC Fire Museum - ABC7 New York",
+      "summary": "Latest report from ABC7 New York.",
+      "source_line": "LIVE • ABC7 New York • Sat, 19 Dec 2026 22:02:31 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVEMwTW56X3luNlFkYk5jZkV3NzZzNWl3WEJ1WkhyYVRhVlg1SmZqdnJiVld2Tk1VVi0yUEdZeVlnNVAtV1drUElJMTk4TjhUY255c0s3Skxtb3JJdU01bG55alRYTUhvSUNycW54RVlNYnhLNUVZSW4wZlNSdEpXRlFB0gGHAUFVX3lxTE8zVC1iRnpraGM0NVBwNm5qSkVJZE4waHVpOUwyOENrejEtamYzWTZJRzN3cV9SY3RvRVpORTVQVEgtdV9qelZ1enRUX1poNXBkMXdFa0lvSUZDaXNTMGJBZnU0cGZRc1BpcEJGSHhyNTVtTGY3VnNUWWV3ZlhqMXc2LW1XTFRWTQ?oc=5",
       "image": "",
       "reflection": {
         "verse_text": "Seek peace and pursue it.",
@@ -606,10 +606,10 @@
     {
       "id": "live-44",
       "category": "New York",
-      "headline": "At Luigi Mangione’s Federal Sentencing, Two Families ‘Destroyed’ by a Killing - The New York Times",
-      "summary": "Latest report from The New York Times.",
-      "source_line": "LIVE • The New York Times • Sat, 19 Dec 2026 16:46:29 GMT",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOVzdzdGV0dXUxTWFQQmg4cUgzc3Z4SGJuNGhTT3pZZ0M3WUVLSnJza3l6anJBNTRPbklUQ3FXWXE4RFgtbmJWZ2EwU3BZRHlLTHBEekpXRndlMDBueVNhSEhBcnFjd0NkTXVFQlZ1T1VPYnNyOEZ5SWo0NmNfdmRSZUpEUUZERTdyTDRZUDM5Z21BcGk4T2ZZUkpNc2xJTWlrSU5jU0gyTlJDMXhvRlhjNmJGNHRwRXc?oc=5",
+      "headline": "Former New York Yankees Player Joining New Team After 17 MLB Seasons - Yahoo Sports",
+      "summary": "Latest report from Yahoo Sports.",
+      "source_line": "LIVE • Yahoo Sports • Sat, 19 Dec 2026 21:07:38 GMT",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNN3h4eEFmQlhRZFdxb0czYk9RejROV2NqYXhjTTd5TzQ4bkp1NUZVdVl0SnpDQ0FkbVlnUXRydDZ2ZS1DMzhzZlVHeG9IQkRNcWs1S1pTR3JOdFF4RlItQ2hOOEFfeHhXQWVpSVFieVdoeE9kMENMeUFMc29nZlptUmFBU0xCU1dUbXlSZ3lxNjY?oc=5",
       "image": "",
       "reflection": {
         "verse_text": "Seek peace and pursue it.",
@@ -619,90 +619,6 @@
     },
     {
       "id": "live-45",
-      "category": "New York",
-      "headline": "Live Updates: Luigi Mangione to Be Sentenced for Stalking in UnitedHealthcare CEO Killing - The New York Times",
-      "summary": "Latest report from The New York Times.",
-      "source_line": "LIVE • The New York Times • Fri, 18 Dec 2026 23:05:31 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcnplc0NUUFFza0xlTTVISkQwaG05OGNhTVE5bzJ6ZGhFX0VEQ19DaFFoTzFzRFpXdDBURzYtaFY5U2FrV1dJdFlwOS1ObF9GUkp4UlpLZlU3Tkx2VkN4T192RlVma3Y1cFFUNW90LUdCMnEwVm9fdlBMTUJCZXBTaXBlUFd0bkx4ZVFZ?oc=5",
-      "image": "",
-      "reflection": {
-        "verse_text": "Seek peace and pursue it.",
-        "verse_reference": "Psalm 34:14",
-        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
-      }
-    },
-    {
-      "id": "live-46",
-      "category": "New York",
-      "headline": "Luigi Mangione sentencing live updates: Judge sentences Mangione to more than 35 years in prison - ABC7 New York",
-      "summary": "Latest report from ABC7 New York.",
-      "source_line": "LIVE • ABC7 New York • Sat, 19 Dec 2026 11:31:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWmtzM01JSFp4dHJwZ0xvYUoyRExvSTFqLUFtNGFHWjBURFNKNHpoM0hXYmxXVmZsc0l1T1ZuNTkwV2JmRWFmRDVQTUhsNlNmX3N6czNEa0h5Y25JNlAzZ3Z3d3JBSHdycHhaTFhUUmhtTGpRQUlNUlBpRjBfVHZzY2ZtV2psMWJEanRTLUt2aGlnVC1T?oc=5",
-      "image": "",
-      "reflection": {
-        "verse_text": "Seek peace and pursue it.",
-        "verse_reference": "Psalm 34:14",
-        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
-      }
-    },
-    {
-      "id": "live-47",
-      "category": "New York",
-      "headline": "Jacky Liang funeral: Loved ones from China to New York honor slain Brooklyn chef - CNN",
-      "summary": "Latest report from CNN.",
-      "source_line": "LIVE • CNN • Fri, 18 Dec 2026 09:00:20 GMT",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1kNGZ0SmlySWZ6TFpnaTkyVFRyTTFtc2NDZzMtT2xvbzBVS2hia09fX2l3U2t2VmctMFZnRXllbXR6cjRVZmZVTXk0c1VBeHNUSko4NUNoUjB3dDNwX05JZm1Hb2pFYjFrVVBlR0FoQQ?oc=5",
-      "image": "",
-      "reflection": {
-        "verse_text": "Seek peace and pursue it.",
-        "verse_reference": "Psalm 34:14",
-        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
-      }
-    },
-    {
-      "id": "live-48",
-      "category": "New York",
-      "headline": "Mourners Gather at Jacky Liang’s Funeral, Saying They See Themselves in Him - The New York Times",
-      "summary": "Latest report from The New York Times.",
-      "source_line": "LIVE • The New York Times • Sat, 19 Dec 2026 16:27:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOclMxNUFQY2UwOFUzZmE1Vm1Da3NmT2luOVVRS21pOXdDUmlkOFZzakJxbkpHSVBrSXZ1YllGbW05b2dwSTZRNFhsUzJuZmMwYzh4OVlsWkVDZUFiaUluSlpaVGJHNVhrSWN3Q2IydVFlRDdhV1lyN0E4SF9maEQ2eDNB?oc=5",
-      "image": "",
-      "reflection": {
-        "verse_text": "Seek peace and pursue it.",
-        "verse_reference": "Psalm 34:14",
-        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
-      }
-    },
-    {
-      "id": "live-49",
-      "category": "New York",
-      "headline": "Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial - BBC",
-      "summary": "Latest report from BBC.",
-      "source_line": "LIVE • BBC • Fri, 18 Dec 2026 19:55:02 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB5REkyR0piNi1VLXJzUGwyWG8xbXk1VmhXeUswcjVfZFY4ajNDVWRYYlVUeWJmSGdOc0g4TDdPXzladWZoeTZGaC1pWjJWaGRwUXhTakxfZkVIc0E?oc=5",
-      "image": "",
-      "reflection": {
-        "verse_text": "Seek peace and pursue it.",
-        "verse_reference": "Psalm 34:14",
-        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
-      }
-    },
-    {
-      "id": "live-50",
-      "category": "New York",
-      "headline": "Huge sinkhole opens up under Fourth Avenue in Brooklyn, New York – video - The Guardian",
-      "summary": "Latest report from The Guardian.",
-      "source_line": "LIVE • The Guardian • Sat, 19 Dec 2026 11:50:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUTFzSVJsUkY4Wk00LWVvY1lPbklKSGJFYlR2bTM1dVREclo5N2hzVUI3QjVBdS1EWmlOcDB4ZkRQajg5bUc2RGFWR2pPbjQ3TlRObjBKcTFxcDJGaDVXZm1VTVdfb0pJYTJEck5sTVZnX055ZVkyUXpQQmxWbmpqSHg3UzJyWEgtMDhmOHVQemJGUy1RRHZoN1RlU2U3c2M?oc=5",
-      "image": "",
-      "reflection": {
-        "verse_text": "Seek peace and pursue it.",
-        "verse_reference": "Psalm 34:14",
-        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
-      }
-    },
-    {
-      "id": "live-51",
       "category": "New York",
       "headline": "Sinkhole in Brooklyn Leads to Evacuations and Subway Delays After Water Main Break - The New York Times",
       "summary": "Latest report from The New York Times.",
@@ -716,12 +632,96 @@
       }
     },
     {
-      "id": "live-52",
+      "id": "live-46",
+      "category": "New York",
+      "headline": "Huge sinkhole opens up under Fourth Avenue in Brooklyn, New York – video - The Guardian",
+      "summary": "Latest report from The Guardian.",
+      "source_line": "LIVE • The Guardian • Sat, 19 Dec 2026 11:50:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUTFzSVJsUkY4Wk00LWVvY1lPbklKSGJFYlR2bTM1dVREclo5N2hzVUI3QjVBdS1EWmlOcDB4ZkRQajg5bUc2RGFWR2pPbjQ3TlRObjBKcTFxcDJGaDVXZm1VTVdfb0pJYTJEck5sTVZnX055ZVkyUXpQQmxWbmpqSHg3UzJyWEgtMDhmOHVQemJGUy1RRHZoN1RlU2U3c2M?oc=5",
+      "image": "",
+      "reflection": {
+        "verse_text": "Seek peace and pursue it.",
+        "verse_reference": "Psalm 34:14",
+        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
+      }
+    },
+    {
+      "id": "live-47",
       "category": "New York",
       "headline": "Massive sinkhole forms after water main break in Brooklyn - ABC7 New York",
       "summary": "Latest report from ABC7 New York.",
       "source_line": "LIVE • ABC7 New York • Sat, 19 Dec 2026 11:47:28 GMT",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUkhIN3FpenhGeWFPV2szUkMxOHpIdHlfelcxTlJWMXhJQ1pZb09NZURLLWZYcDJ3LTZYS3pONG5oV3BrcEF4MkoyQmgtb1pUcTMtTVQ1YkZZcm1ZQ3hDT0dsX3h2bVgwaFBORzhuNFkzS2t6aFhucGNiQjBuVmp5TThxYUUxbjB1MUHSAY8BQVVfeXFMTzFJcTgyZzJxTk9ndFZjZUY2NjJPVDRtZlNfVmJNTjFwRFFHNkpXWUNMNk83R0xTU0JIQThkVHgxc3BISldVTlJUTUdwYTZMNFdUQkpTNnpHQy1UbXhxT0xFYk92dzEtVFNBU1R1SjhXZmRmTDFTQ3BweUktZWZEWjFFeXZ4XzZsR2R1Z0hwQUU?oc=5",
+      "image": "",
+      "reflection": {
+        "verse_text": "Seek peace and pursue it.",
+        "verse_reference": "Psalm 34:14",
+        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
+      }
+    },
+    {
+      "id": "live-48",
+      "category": "New York",
+      "headline": "Jacky Liang funeral: Loved ones from China to New York honor slain Brooklyn chef - CNN",
+      "summary": "Latest report from CNN.",
+      "source_line": "LIVE • CNN • Fri, 18 Dec 2026 09:00:20 GMT",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1kNGZ0SmlySWZ6TFpnaTkyVFRyTTFtc2NDZzMtT2xvbzBVS2hia09fX2l3U2t2VmctMFZnRXllbXR6cjRVZmZVTXk0c1VBeHNUSko4NUNoUjB3dDNwX05JZm1Hb2pFYjFrVVBlR0FoQQ?oc=5",
+      "image": "",
+      "reflection": {
+        "verse_text": "Seek peace and pursue it.",
+        "verse_reference": "Psalm 34:14",
+        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
+      }
+    },
+    {
+      "id": "live-49",
+      "category": "New York",
+      "headline": "Mourners Gather at Jacky Liang’s Funeral, Saying They See Themselves in Him - The New York Times",
+      "summary": "Latest report from The New York Times.",
+      "source_line": "LIVE • The New York Times • Sat, 19 Dec 2026 16:27:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOclMxNUFQY2UwOFUzZmE1Vm1Da3NmT2luOVVRS21pOXdDUmlkOFZzakJxbkpHSVBrSXZ1YllGbW05b2dwSTZRNFhsUzJuZmMwYzh4OVlsWkVDZUFiaUluSlpaVGJHNVhrSWN3Q2IydVFlRDdhV1lyN0E4SF9maEQ2eDNB?oc=5",
+      "image": "",
+      "reflection": {
+        "verse_text": "Seek peace and pursue it.",
+        "verse_reference": "Psalm 34:14",
+        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
+      }
+    },
+    {
+      "id": "live-50",
+      "category": "New York",
+      "headline": "Live Updates: Mamdani and Hochul Attend Jacky Liang’s Funeral in Brooklyn - The New York Times",
+      "summary": "Latest report from The New York Times.",
+      "source_line": "LIVE • The New York Times • Fri, 18 Dec 2026 22:11:29 GMT",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE16QnRTLXVudDdEeXdSSkpMZ0x0RlNqWE9QWkZ1X2VYSzgxcEpHNXpxclRONlpfVk4tb3FHUl85MlNHNVVPOU9vdGxIaG1mRlY5eEtaeDdPZk5iaEVsRzdrdTlBNUlqOGkwcHc3MEZBMHJSNHNiUEVv?oc=5",
+      "image": "",
+      "reflection": {
+        "verse_text": "Seek peace and pursue it.",
+        "verse_reference": "Psalm 34:14",
+        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
+      }
+    },
+    {
+      "id": "live-51",
+      "category": "New York",
+      "headline": "New York Knicks vs. Washington Wizards Live Score and Stats - December 18, 2026 Gametracker - CBS Sports",
+      "summary": "Latest report from CBS Sports.",
+      "source_line": "LIVE • CBS Sports • Sat, 19 Dec 2026 02:56:06 GMT",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA5dXQ4OWtWZlVKdmNuRFhlcWxob1l1ZVlLT0RraGVTbzFTQXd0c1BYcDJfSFhIYUM5dGdxQmU1OThUM0J6ZUVBdE4wYVZMcWJqOXZ2czREbG8wbHFVYjNSUG1UQnhERXprZm5NY1FrRlZ3MlFuWGVF?oc=5",
+      "image": "",
+      "reflection": {
+        "verse_text": "Seek peace and pursue it.",
+        "verse_reference": "Psalm 34:14",
+        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
+      }
+    },
+    {
+      "id": "live-52",
+      "category": "New York",
+      "headline": "Next man up: George, Sarr, and Ayton push Wizards past New York - Bullets Forever",
+      "summary": "Latest report from Bullets Forever.",
+      "source_line": "LIVE • Bullets Forever • Sat, 19 Dec 2026 15:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWXJnYUtVNnpWa013OS1WMmFhMDcyckRZbnN1djBPeVpUYkp6M2Qwb0xJbXlOenAtSHV6MjBoTk1ZdVpHSjA0QTJISmp4cDhPWmdXRGdfMlBvcTlFZDdvQWRRZGQzRFpqWHRFQU44NlpiUFRZWkREZkJnc0lzMzBFUXdIVHdBNHhHbE9fZ09qaG5hWlhVZEF5WE9Fc2pDZXk2MDJGV0h6eDV6S2VIS1E3eDZwMzJEeVhfZjdpS29pY0tYZ185YU0wa0dUVnVYX191TEh3?oc=5",
       "image": "",
       "reflection": {
         "verse_text": "Seek peace and pursue it.",
@@ -746,10 +746,10 @@
     {
       "id": "live-54",
       "category": "New York",
-      "headline": "New York Knicks vs. Washington Wizards Live Score and Stats - December 18, 2026 Gametracker - CBS Sports",
-      "summary": "Latest report from CBS Sports.",
-      "source_line": "LIVE • CBS Sports • Sat, 19 Dec 2026 02:56:06 GMT",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA5dXQ4OWtWZlVKdmNuRFhlcWxob1l1ZVlLT0RraGVTbzFTQXd0c1BYcDJfSFhIYUM5dGdxQmU1OThUM0J6ZUVBdE4wYVZMcWJqOXZ2czREbG8wbHFVYjNSUG1UQnhERXprZm5NY1FrRlZ3MlFuWGVF?oc=5",
+      "headline": "Hochul Intends to Veto Ban on Surveillance Pricing in New York - The New York Times",
+      "summary": "Latest report from The New York Times.",
+      "source_line": "LIVE • The New York Times • Sat, 19 Dec 2026 16:20:41 GMT",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOYVdkY1Nxa0x1Zlk0SUM0MHo0NlctV1lobmswYnpwVzduUTM3ZkJyZHYzc2NGemNXWUszYVVtbDhIOXhtTlFpQ0hud2JUWTk4MFg1dE1KMjNWYVQ5V2pSeXNTN0J4aURjWmJDYVBsUkhFYzZCalV1cS1TbUFLQWFtaFI4VVNiYTdEUFFtbVBSYW53dw?oc=5",
       "image": "",
       "reflection": {
         "verse_text": "Seek peace and pursue it.",
@@ -760,10 +760,10 @@
     {
       "id": "live-55",
       "category": "New York",
-      "headline": "Next man up: George, Sarr, and Ayton push Wizards past New York - Bullets Forever",
-      "summary": "Latest report from Bullets Forever.",
-      "source_line": "LIVE • Bullets Forever • Sat, 19 Dec 2026 15:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOWXJnYUtVNnpWa013OS1WMmFhMDcyckRZbnN1djBPeVpUYkp6M2Qwb0xJbXlOenAtSHV6MjBoTk1ZdVpHSjA0QTJISmp4cDhPWmdXRGdfMlBvcTlFZDdvQWRRZGQzRFpqWHRFQU44NlpiUFRZWkREZkJnc0lzMzBFUXdIVHdBNHhHbE9fZ09qaG5hWlhVZEF5WE9Fc2pDZXk2MDJGV0h6eDV6S2VIS1E3eDZwMzJEeVhfZjdpS29pY0tYZ185YU0wa0dUVnVYX191TEh3?oc=5",
+      "headline": "New York Governor Hochul Vetos Surveillance Pricing Law - Gizmodo",
+      "summary": "Latest report from Gizmodo.",
+      "source_line": "LIVE • Gizmodo • Sat, 19 Dec 2026 19:53:11 GMT",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVjA1MklZWW45WFd5T3NxRElvLWRPTV9YZGw0RDM5cEhreHVVbzFTWng1WnllcV9xQkN0b2NGUm9pUmZWZXBfQlZKVkZrTzdLQlpfOXpmek5UNEk4bGFzcVNfb2lJWmM0S05taG5kNnd5aXdFdlotdVp6eWZVV1FvVGJYNGpqa09lYTAzMGxKOTVONVhxNDdteXVyT2NLdHRWVWJSNDRQaHFZZFZ4SWNCclg0M25RQkk?oc=5",
       "image": "",
       "reflection": {
         "verse_text": "Seek peace and pursue it.",
@@ -773,6 +773,20 @@
     },
     {
       "id": "live-56",
+      "category": "New York",
+      "headline": "Hochul Vetoes Surveillance Pricing Bill in New York - The American Prospect",
+      "summary": "Latest report from The American Prospect.",
+      "source_line": "LIVE • The American Prospect • Sat, 19 Dec 2026 17:28:53 GMT",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSEJHRG1wby1ZanZWZUdCOHF0TmZDUkQ3QlNlenlPd2o5RFhXcGFPVEpabU5pYUVnVFZBTmFuYjFEMXZyVUxsMS1vTExXRkZELW9JT0o4SDE4cVpMc25FVnFhdEZQRzg3eDc1b0tPYWxqeHhLMEhPNFJzelNPQjgxM3FaUGl5OGVMUmxMRW5yZTE0MjlZR1E?oc=5",
+      "image": "",
+      "reflection": {
+        "verse_text": "Seek peace and pursue it.",
+        "verse_reference": "Psalm 34:14",
+        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
+      }
+    },
+    {
+      "id": "live-57",
       "category": "New York",
       "headline": "NYC’s Mamdani-backed Amazon delivery bill has contractors and their drivers worried about jobs - New York Post",
       "summary": "Latest report from New York Post.",
@@ -786,26 +800,12 @@
       }
     },
     {
-      "id": "live-57",
-      "category": "New York",
-      "headline": "New York City Passes Bill to Limit Amazon’s Outsourcing of Deliveries - The New York Times",
-      "summary": "Latest report from The New York Times.",
-      "source_line": "LIVE • The New York Times • Thu, 17 Dec 2026 08:00:11 GMT",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNHdLcGlHMENQdDRNZkVReUJZZDd4UHZJTC1XV3AzdkdrRG1iSW9oV09KekM2aWhXczVYQWd2dnBWRERDTnZwRkxabHFBYUR6YU9LRmxyME92Tl8yWlptM2dNUUZHZDVITDFuV29kMHo2OFFPVWNxdUp4Zld3ajhULTVMOTNQM00zWnVPMUl0dUVIUQ?oc=5",
-      "image": "",
-      "reflection": {
-        "verse_text": "Seek peace and pursue it.",
-        "verse_reference": "Psalm 34:14",
-        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
-      }
-    },
-    {
       "id": "live-58",
       "category": "New York",
-      "headline": "Opinion | New York City Wants to Crack Down on Amazon. This Could Be Seismic. - The New York Times",
-      "summary": "Latest report from The New York Times.",
-      "source_line": "LIVE • The New York Times • Wed, 16 Dec 2026 16:00:06 GMT",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNa004QWEzSmNMc09nMTByOGR4QzVpc2xrVVVfMnhwMVh2VW51dVBPM0x0bzdNVGVzT0Jac1VCdmkzS3d1dU50NVFYelY2aU9QektNV3ROOG40ak1zT2h2NVVOM2VUYndmbGw3Q0ZVOUNWdW1QLVFjXy1kYk5MdUtzTzBRTQ?oc=5",
+      "headline": "Jennifer Beals slept in a New York park before landing her 'Flashdance' breakout role - Fox News",
+      "summary": "Latest report from Fox News.",
+      "source_line": "LIVE • Fox News • Sat, 19 Dec 2026 19:00:03 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUWNZLUQxNHNIbUlEYUdwT2UwTDNGUDYwZ0U3MTdyaVgyNktBQWNESEhWRUd3azcyS0xHZ3NsX2ZEckJ6b1VLSTFxaXd1bnQ4ckM1aTdQOW9hZHdoZUhaT1dEN0pYWWw5UzNwWjZqdWJURXc0a0NvQUxFc1NWQ0FjaEVEYk1WY3VrWnhYYzUxU1ZDQXZWd1FwUDBIME80d0NkdGJ1MzgxS0Y?oc=5",
       "image": "",
       "reflection": {
         "verse_text": "Seek peace and pursue it.",
@@ -816,10 +816,10 @@
     {
       "id": "live-59",
       "category": "New York",
-      "headline": "I was once a celebrity makeup artist. Then I spent 224 days in New York City homeless shelters - The Guardian",
-      "summary": "Latest report from The Guardian.",
-      "source_line": "LIVE • The Guardian • Sat, 19 Dec 2026 12:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8wLXlZcXBKQlpPM012Q1lfTi1QclI4cXdQYzFMMFUyWmJ6YWltTVB3eFNWOWltNWFFUWxkMk9aNDRTb01tQnFqSVlLVE42aEp6bHhrdzRpTE50VGQyU2hyQXdOVy01T2tWYlp0TEZ3aGtiTzFWYkhnbkJ5cmF2QjA?oc=5",
+      "headline": "NYCFC hire Lee Johnson from sister club Lommel after Robbie Keane links - ESPN",
+      "summary": "Latest report from ESPN.",
+      "source_line": "LIVE • ESPN • Fri, 18 Dec 2026 18:39:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUkFjTHJra0tMQ25TTlZtOWpRaFhVNThHYmc1U1ZQRFllZjJrWFhndnBnbkxYZndkSFZ2YzBXU3dNX05BcUoyc1J2eGdLM0ZkSVBPbG1yUG5XY3dwRUN2cy1DWFBha1NBeDRiV1Y2aUx2NEFWLXNTbnhhQUJ5UjVYTmQyT0lpcU5pRHNBUy1YT1lzY0MySTJnVA?oc=5",
       "image": "",
       "reflection": {
         "verse_text": "Seek peace and pursue it.",
@@ -830,10 +830,10 @@
     {
       "id": "live-60",
       "category": "New York",
-      "headline": "Upstate New York governments sue Trump over Lake America name change - Politico",
-      "summary": "Latest report from Politico.",
-      "source_line": "LIVE • Politico • Fri, 18 Dec 2026 19:50:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeUZSd0Y0VTR3d2dpM21SWlVjOFdpOFBXXy1ueDFaYUV3X1Q1TDNOMFBmbC1PSmdkZHNza1pjQUlNc2Jyb0RZQVVyU0FiamFJMGVINTc4Sk5RQ0lLUkNYR0s0MzVtU0lvYWFYU1QxSlBIYXJ4QmRFSEl0ZGhwXzZsMnU5bm1NVEN3Vlk4eWtWcFB1ZHQzLWdoWlpsSQ?oc=5",
+      "headline": "How Do We Get New York City Drivers Out Of Their Humongous Cars? - Defector",
+      "summary": "Latest report from Defector.",
+      "source_line": "LIVE • Defector • Fri, 18 Dec 2026 14:22:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWDg3eWw1NzA2UEFwOEU3R3dGWE9NTDlWM1dKXzQ3ZXNoRGdqT05YZjQxc2NhYl9YNUUySHlhaEtWX0dtNWVhanpsV2wxU2pZdHBON2ZtNG8wVjFfaS1vT25kbGtabkE0U1FuZFNoU25wc1JyZkhERHNiRk5oaTllZzJzTVRCekpOX2hxSg?oc=5",
       "image": "",
       "reflection": {
         "verse_text": "Seek peace and pursue it.",

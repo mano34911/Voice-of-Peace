@@ -1,8 +1,22 @@
 {
-  "updated": "2027-01-01T22:13:12.571298+00:00",
+  "updated": "2027-01-02T02:41:21.253718+00:00",
   "stories": [
     {
       "id": "live-1",
+      "category": "Peace",
+      "headline": "Missile alerts across Ukraine minutes after U.S.-brokered New Year ceasefire ends - NBC News",
+      "summary": "Latest report from NBC News.",
+      "source_line": "LIVE • NBC News • Fri, 01 Jan 2027 22:03:58 GMT",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaGhxaTRwakZOMHQ2ZTViVGRfY1NDc1RuSUVWVHNfb0N1SDZaLXBRNG5SUFVFMjFnYXBZX1pJZVY0alluM295RnNmVWNYRjRhaFY4OFI1c1hDWThySEpMWGRpdmpmQUctUWIzTDdYQlVrTlFxeVBSVWtPY3RXc2VGYXB6V2U0bGZOVUV3OTI3eUVYOGxWZFE?oc=5",
+      "image": "",
+      "reflection": {
+        "verse_text": "Seek peace and pursue it.",
+        "verse_reference": "Psalm 34:14",
+        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
+      }
+    },
+    {
+      "id": "live-2",
       "category": "Peace",
       "headline": "Pope urges peace and salvation for world dominated by 'worship of power' - NPR",
       "summary": "Latest report from NPR.",
@@ -16,7 +30,21 @@
       }
     },
     {
-      "id": "live-2",
+      "id": "live-3",
+      "category": "Peace",
+      "headline": "Russia, Ukraine accuse each other of thousands of violations before New Year truce expires - Reuters",
+      "summary": "Latest report from Reuters.",
+      "source_line": "LIVE • Reuters • Fri, 01 Jan 2027 22:42:59 GMT",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMTZQQ1FOQzZCZkFzTHFBNUI1bGxWX0l2NEliMGVXa1VsRkZvdy1pY2tIN2hyWjNtc1JxWkJBT09iVWMwZGszbVNjT3JpeXpKVzZ3REFZbkx0b3NSeVBzUmdXTDd0Rmg1cjA5dWJRSGNXQlJXUWt6OHZxdVBFMk5KeDVwM21mNnNqNTZGdG1ja0k1bVhkUmh1LTZEVmNYdFU?oc=5",
+      "image": "",
+      "reflection": {
+        "verse_text": "Seek peace and pursue it.",
+        "verse_reference": "Psalm 34:14",
+        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
+      }
+    },
+    {
+      "id": "live-4",
       "category": "Peace",
       "headline": "Russia violated new year ceasefire killing six people, says Ukraine - The Guardian",
       "summary": "Latest report from The Guardian.",
@@ -30,7 +58,7 @@
       }
     },
     {
-      "id": "live-3",
+      "id": "live-5",
       "category": "Peace",
       "headline": "53 dialogue processes seek to restore peace around the world - Vatican News",
       "summary": "Latest report from Vatican News.",
@@ -44,40 +72,12 @@
       }
     },
     {
-      "id": "live-4",
-      "category": "Peace",
-      "headline": "As Conflicts Rage Globally, Pope Leo XIV Appeals for Peace - The New York Times",
-      "summary": "Latest report from The New York Times.",
-      "source_line": "LIVE • The New York Times • Fri, 01 Jan 2027 20:35:52 GMT",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04c3loWXZtN1VxZmlxWXd5dkFvMDJtZWQ1MDZvWHZQeTV0UVFpQVNDWWtiMVNzTjI1T3JIa2tMaGFFNldmSFgyOHE3MTFoUV9HMmYyUS1yek9mdEZ1dFgtTlQwZDhhc3NSTXFMTTNHSjRERFRHTWxjWkFQM0hyQVk?oc=5",
-      "image": "",
-      "reflection": {
-        "verse_text": "Seek peace and pursue it.",
-        "verse_reference": "Psalm 34:14",
-        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
-      }
-    },
-    {
-      "id": "live-5",
-      "category": "Peace",
-      "headline": "Russian attacks kill six in Ukraine during new year ceasefire, Kyiv says - BBC",
-      "summary": "Latest report from BBC.",
-      "source_line": "LIVE • BBC • Fri, 01 Jan 2027 14:22:43 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BeU5LZU1lRk5MdHQyaHZnZ3RFamRwQzNWTTNYQmpHTlVjdVRZM0stWk5vcGNmWmNGUDZ5S3VONXlWUWZkTkpVQ0RZckk3NEpGZ0VLTTctTy1pR1k?oc=5",
-      "image": "",
-      "reflection": {
-        "verse_text": "Seek peace and pursue it.",
-        "verse_reference": "Psalm 34:14",
-        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
-      }
-    },
-    {
       "id": "live-6",
       "category": "Peace",
-      "headline": "Russia, Ukraine accuse each other of thousands of New Year truce violations - Reuters",
-      "summary": "Latest report from Reuters.",
-      "source_line": "LIVE • Reuters • Fri, 01 Jan 2027 20:04:45 GMT",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMTZQQ1FOQzZCZkFzTHFBNUI1bGxWX0l2NEliMGVXa1VsRkZvdy1pY2tIN2hyWjNtc1JxWkJBT09iVWMwZGszbVNjT3JpeXpKVzZ3REFZbkx0b3NSeVBzUmdXTDd0Rmg1cjA5dWJRSGNXQlJXUWt6OHZxdVBFMk5KeDVwM21mNnNqNTZGdG1ja0k1bVhkUmh1LTZEVmNYdFU?oc=5",
+      "headline": "Russian attacks killed six in Ukraine during new year ceasefire, Kyiv says - BBC",
+      "summary": "Latest report from BBC.",
+      "source_line": "LIVE • BBC • Fri, 01 Jan 2027 21:47:59 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BeU5LZU1lRk5MdHQyaHZnZ3RFamRwQzNWTTNYQmpHTlVjdVRZM0stWk5vcGNmWmNGUDZ5S3VONXlWUWZkTkpVQ0RZckk3NEpGZ0VLTTctTy1pR1k?oc=5",
       "image": "",
       "reflection": {
         "verse_text": "Seek peace and pursue it.",
@@ -88,10 +88,10 @@
     {
       "id": "live-7",
       "category": "Peace",
-      "headline": "Missile alerts across Ukraine minutes after U.S.-brokered New Year ceasefire ends - NBC News",
-      "summary": "Latest report from NBC News.",
-      "source_line": "LIVE • NBC News • Fri, 01 Jan 2027 21:27:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaGhxaTRwakZOMHQ2ZTViVGRfY1NDc1RuSUVWVHNfb0N1SDZaLXBRNG5SUFVFMjFnYXBZX1pJZVY0alluM295RnNmVWNYRjRhaFY4OFI1c1hDWThySEpMWGRpdmpmQUctUWIzTDdYQlVrTlFxeVBSVWtPY3RXc2VGYXB6V2U0bGZOVUV3OTI3eUVYOGxWZFE?oc=5",
+      "headline": "As Conflicts Rage Globally, Pope Leo XIV Appeals for Peace - The New York Times",
+      "summary": "Latest report from The New York Times.",
+      "source_line": "LIVE • The New York Times • Fri, 01 Jan 2027 22:47:27 GMT",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04c3loWXZtN1VxZmlxWXd5dkFvMDJtZWQ1MDZvWHZQeTV0UVFpQVNDWWtiMVNzTjI1T3JIa2tMaGFFNldmSFgyOHE3MTFoUV9HMmYyUS1yek9mdEZ1dFgtTlQwZDhhc3NSTXFMTTNHSjRERFRHTWxjWkFQM0hyQVk?oc=5",
       "image": "",
       "reflection": {
         "verse_text": "Seek peace and pursue it.",
@@ -102,10 +102,10 @@
     {
       "id": "live-8",
       "category": "Peace",
-      "headline": "Pope Leo XIV opens 2027 with appeals for peace and religious freedom - Religion News Service",
-      "summary": "Latest report from Religion News Service.",
-      "source_line": "LIVE • Religion News Service • Fri, 01 Jan 2027 16:38:47 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdDZaMS04eGhFeU8zOE9lWGxrRmpibVBvc25NQ0RaUUVidDBxWHU4a3JadDd0U0ppUmNqRnVYTTYxelduWFF1VDBKX3lLZFhnNWRDZ0RzNDdkbnJmSmJzQi1LanNLNWlVU1hrQ0d4TlM0Nll0ZURhWkl0NXVUZTRzRFNldFlnQ3lDSWh0NU5QWlJQMTBBb29LeHg5ZUhPMl9jOWR1N1U2ZHY?oc=5",
+      "headline": "Missile alerts issued across Ukraine after New Year ceasefire ends - Al Jazeera",
+      "summary": "Latest report from Al Jazeera.",
+      "source_line": "LIVE • Al Jazeera • Fri, 01 Jan 2027 23:44:39 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdlptQlNVZFZMQWg2YUV6VEh2TGlISmcxTm0xdjZuZHkwdG5sQTRCb2pLVFBXa2JTSUJKci1FemdxWnZJQ18wSHlZNUtfVmlJdjU0d0hfN1JDWnJta0J2NTN4cmRieXRoS0JJeC1CcFhLeC1ESV9iQnIyMUpoY2E0WUt3RWdVSTJMUUFleE1LSzdEVjJEQVdpT002aDFQOV9pcGJ6eTVNWjRZUdIBrwFBVV95cUxQWFJZRHVaZkNlbk1jRHllXzF4M3ZlMUFWdjRkS3Z4X3ByQmZDb1poY0tDQm5TTUhvSHNBMS1odFh5Z083MDhvUFNDbnI0TEd0cnJkWUlwRHFRRk9vN3RPNjhhamVJMmtGY2ZUSmR5d2NjbHkzOEE4eXhuaEZQd2g3VVdxbWYyeUZDMzdmckJ3MjdGbzVjTng5WXllcVZUZXFXUUtscmtRTnN4cnN1ODNF?oc=5",
       "image": "",
       "reflection": {
         "verse_text": "Seek peace and pursue it.",
@@ -115,6 +115,20 @@
     },
     {
       "id": "live-9",
+      "category": "Peace",
+      "headline": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends - France 24",
+      "summary": "Latest report from France 24.",
+      "source_line": "LIVE • France 24 • Fri, 01 Jan 2027 21:59:01 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeHVhNU1KaktDMEFIbmYxZEZ2cHBqRzJWUmFsMnRkUTQ2RHhrUllOT01odjRKbS1adERtRDFWT2NCR2N1LVNkWG02bWhnaFFPaW9xN3hhSFdDQ0JCVW1mVE42X05BVTJyZHlVcGRhLUJqdnpkdGQ4dEFDaDZOQUNoVGpJR05JMWI1LW1jeGowbml1VmdTd1ZCMjdwVXd2NUg3NDJLYWRCMndjWUtFZ2xJQTNRWU5BZGQyUHk0?oc=5",
+      "image": "",
+      "reflection": {
+        "verse_text": "Seek peace and pursue it.",
+        "verse_reference": "Psalm 34:14",
+        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
+      }
+    },
+    {
+      "id": "live-10",
       "category": "Peace",
       "headline": "Fight ends in stabbing at McDonald's on Peace Street in Raleigh - WRAL",
       "summary": "Latest report from WRAL.",
@@ -128,7 +142,35 @@
       }
     },
     {
-      "id": "live-10",
+      "id": "live-11",
+      "category": "Peace",
+      "headline": "In Wake of President Trump’s Decision to Resume Strikes in War on Iran, Gallego Denounces the Move and Urges Return to Diplomacy - U.S. Senate (.gov)",
+      "summary": "Latest report from U.S. Senate (.gov).",
+      "source_line": "LIVE • U.S. Senate (.gov) • Sat, 02 Jan 2027 02:27:41 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOekxBdXFnbi14Q2VjSHgwSEtNem9XVDlrd3psR0YyMVBOQXpNZXJaX0pKYWVjN0YzZlFZaUFGZkVacmRIZm5RbllRT0hmeGpPUTJWUHFpV3NnZm5IaWFFX1hwczBTMzJJQW11ajJlTU9RTWxnQUc2WVkxR0UzRUl1MDhZc29UQ3UxcExGZkV5R1NuVDBKQXo3NmtUcVZsR2tyck12QlFia3hNUVFyUVV1MlUza1pqQmVqcnRzNWMxa2xrcnVvWmtEU1RaekxaTkxpQUxGSG9IOVJ5cDhmZUp4cUhKdE1rbWZaN3RfYUpwWEJ2ZklacXNqSmFScUNZYmhySkl1blJQbC1PUQ?oc=5",
+      "image": "",
+      "reflection": {
+        "verse_text": "Seek peace and pursue it.",
+        "verse_reference": "Psalm 34:14",
+        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
+      }
+    },
+    {
+      "id": "live-12",
+      "category": "Peace",
+      "headline": "Pope Leo XIV opens 2027 with appeals for peace and religious freedom - Religion News Service",
+      "summary": "Latest report from Religion News Service.",
+      "source_line": "LIVE • Religion News Service • Fri, 01 Jan 2027 16:38:47 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdDZaMS04eGhFeU8zOE9lWGxrRmpibVBvc25NQ0RaUUVidDBxWHU4a3JadDd0U0ppUmNqRnVYTTYxelduWFF1VDBKX3lLZFhnNWRDZ0RzNDdkbnJmSmJzQi1LanNLNWlVU1hrQ0d4TlM0Nll0ZURhWkl0NXVUZTRzRFNldFlnQ3lDSWh0NU5QWlJQMTBBb29LeHg5ZUhPMl9jOWR1N1U2ZHY?oc=5",
+      "image": "",
+      "reflection": {
+        "verse_text": "Seek peace and pursue it.",
+        "verse_reference": "Psalm 34:14",
+        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
+      }
+    },
+    {
+      "id": "live-13",
       "category": "Peace",
       "headline": "Two-day Russia-Ukraine ceasefire largely holds despite frontline attacks - CNN",
       "summary": "Latest report from CNN.",
@@ -142,54 +184,12 @@
       }
     },
     {
-      "id": "live-11",
-      "category": "Peace",
-      "headline": "Choose peaceful cooperation over AI arms race, pope urges on World Day of Peace - OSV News",
-      "summary": "Latest report from OSV News.",
-      "source_line": "LIVE • OSV News • Fri, 01 Jan 2027 16:27:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTmxtVDA0V0dZY3JPNTBBUEF0SmFoMGJzanhFaG5FbWlzMWVjVC1nTGFoakozejBVc0NxZVNXWFh4X1pwWTktcXNYYk9tTFlHekpWNkZjUTNBUU14VW1RM3NMMmYwVndHeFR2YkxobkxidG1qWm5MaUk0Z2pocGFCZTFyWGJUUmZwbVFv?oc=5",
-      "image": "",
-      "reflection": {
-        "verse_text": "Seek peace and pursue it.",
-        "verse_reference": "Psalm 34:14",
-        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
-      }
-    },
-    {
-      "id": "live-12",
-      "category": "Peace",
-      "headline": "New Year's ceasefire between Russia, Ukraine expires - Anadolu Ajansı",
-      "summary": "Latest report from Anadolu Ajansı.",
-      "source_line": "LIVE • Anadolu Ajansı • Fri, 01 Jan 2027 21:28:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdXFob0x5b1kyWlJuZ1czeUNKS3Qyd2FRLUFESjJBZGlGZkx4Mm9yQ0NROWpicl9NT1UwUTJiWWU1R0UxN3RNS09QR1BtamVrQk9Db3Myb2J4UjU4RklFYjlqT1huV2xKazd3Q0lrZ0JJc1dlUU9GOWJzRGpmMUhoMzBhMG5YODE2MFVOdnpvVVU?oc=5",
-      "image": "",
-      "reflection": {
-        "verse_text": "Seek peace and pursue it.",
-        "verse_reference": "Psalm 34:14",
-        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
-      }
-    },
-    {
-      "id": "live-13",
-      "category": "Peace",
-      "headline": "Pope Leo calls for peace and salvation in New Year's message - DW.com",
-      "summary": "Latest report from DW.com.",
-      "source_line": "LIVE • DW.com • Fri, 01 Jan 2027 16:32:20 GMT",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQT0JxSFNFR3hqNFFVdEhrc2JoVHdYMjlOWjVRN1d5cC1sTnc0RXhQT1VFX1VDQl9kWVJ3RTBxNlp6eUV6bFFwMTM4OXhHLVlJWk9ZRkszYmxob0d6ejA4QjlHRExYNmxkNURoaUlZX3JfWUdiZjV1MWFUSDU0M1JjYnpfWFB6NGdYRGFTamctM0FDek85NzRj0gGXAUFVX3lxTE4zOUdRNENDQXJrZXlIY2xteGp0T09iTnBHS3ZBcUExbzQ2NHkzNlBQenlEY2VrLTZzVzByUWQwbFZTcy0waHRHenRVTTFSZzNMNEdaMXJrcmZDXzlUZVhidVluM2QyREs0RVQxb2plWGJRNjBlMTN0dDJNYVhVUUI1VG1oVHhrckJXTENxSU1hNVdBU2VQaHc?oc=5",
-      "image": "",
-      "reflection": {
-        "verse_text": "Seek peace and pursue it.",
-        "verse_reference": "Psalm 34:14",
-        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
-      }
-    },
-    {
       "id": "live-14",
       "category": "Peace",
-      "headline": "Russia and Ukraine enter 2-day New Year’s ceasefire and swap hundreds more prisoners - AP News",
-      "summary": "Latest report from AP News.",
-      "source_line": "LIVE • AP News • Fri, 01 Jan 2027 07:13:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVC1BZzFBYkJaa1Q2TE15WVdXdkF4M0ZIZWFUS3BYMlQzSkVzSUxKaEhQeGVGdlRVdEFub0g2YzU0MnJmN1Q5SkdZd3AtQkFvNTN1MHp4elkyY0h5WnpJVUFsZEplUUpYZllFR3BHYm84UmZiOWdJV2lIekUtUzNKLUFMRDU0ZkJKc2c1YlF5NGlJZFBYNmdZbDFTdHdVY1pCZXgxUXd5bXpRQQ?oc=5",
+      "headline": "US concluded diplomacy with Iran had 'run its course' — Eisenkot - TRT World",
+      "summary": "Latest report from TRT World.",
+      "source_line": "LIVE • TRT World • Sat, 02 Jan 2027 01:41:54 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9LYTNMd1dxYmx0aGIxMnZUNjY5eG0tRmdxUFFjQzBjVDZLTGRrVFlkZlFhaUJHRWlmRmFTZVk3cmJGb043MlZuNWdjTXJaNlNENG9kR3REYWg?oc=5",
       "image": "",
       "reflection": {
         "verse_text": "Seek peace and pursue it.",
@@ -199,34 +199,6 @@
     },
     {
       "id": "live-15",
-      "category": "Peace",
-      "headline": "Russia, Ukraine accuse each other of ceasefire violations - France 24",
-      "summary": "Latest report from France 24.",
-      "source_line": "LIVE • France 24 • Fri, 01 Jan 2027 16:41:05 GMT",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObko5Q3V1RVRhTXBmZnBsTmItMzlxS2Y1enhkNHdvQzZXMEptaWRpQlNoZ19Ecm9HXzctWEd5R21fTFZ6MkMzWVVHVWE1RDVIcFVGMXMxUXNfSGtBQ2x6Y3U5QWhZbWZQNVA2VzZfeDBlV3JRTXZCbkI0V21tLW9zMTJWV0M5Wk1EZ2htSQ?oc=5",
-      "image": "",
-      "reflection": {
-        "verse_text": "Seek peace and pursue it.",
-        "verse_reference": "Psalm 34:14",
-        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
-      }
-    },
-    {
-      "id": "live-16",
-      "category": "Peace",
-      "headline": "How do we find peace when so many are suffering? - National Catholic Reporter",
-      "summary": "Latest report from National Catholic Reporter.",
-      "source_line": "LIVE • National Catholic Reporter • Fri, 01 Jan 2027 09:04:45 GMT",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZFJCel9Ed096eTVBeTRZQWwxMElkdE15VFE1R01YNXpiNGRPdllNVTNsOG14aHlCSkM3YVJPVGZxUFlTVF9lWS1Mbkpqb0RHbWtnOEdpaFJ1QlEzZWM3Rkk1WFdNUDNQVE9LbVhGNzAyVjF4d3ZsNXRVanZKTzdEdU04V3lCeUxBa0RGQzFISDJ3UU9uMFNZ?oc=5",
-      "image": "",
-      "reflection": {
-        "verse_text": "Seek peace and pursue it.",
-        "verse_reference": "Psalm 34:14",
-        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
-      }
-    },
-    {
-      "id": "live-17",
       "category": "Peace",
       "headline": "Russia and Ukraine enter 2-day New Year ceasefire, set to swap more prisoners - NPR",
       "summary": "Latest report from NPR.",
@@ -240,7 +212,7 @@
       }
     },
     {
-      "id": "live-18",
+      "id": "live-16",
       "category": "Peace",
       "headline": "Pope at Mass: Winds of change deepen our desire for peace and freedom - Vatican News",
       "summary": "Latest report from Vatican News.",
@@ -254,7 +226,7 @@
       }
     },
     {
-      "id": "live-19",
+      "id": "live-17",
       "category": "Peace",
       "headline": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations - BBC",
       "summary": "Latest report from BBC.",
@@ -268,12 +240,40 @@
       }
     },
     {
+      "id": "live-18",
+      "category": "Peace",
+      "headline": "New Ukraine peace talks possible in January, Kremlin says - Al Jazeera",
+      "summary": "Latest report from Al Jazeera.",
+      "source_line": "LIVE • Al Jazeera • Wed, 30 Dec 2026 20:34:10 GMT",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUHQ0Tjg3N2FGdjFCTWhYbzNHTnF0WlNhLTgxWVhSMG9nOHNxM0Z4Z05MNi1PaUlzWnIybUJKMVlBTzFiazA2MUJFLTRGd19WSVpOMXRHZ1RlNVJZdlZrb2djSkhQLWhSQzhyTjRQdldTemtCTVdHQ2RaX2ZpbFZFWkd1WjAzdkJTZXpvNTZBOFhVSTFYamNYUWdyb2p5ZknSAaQBQVVfeXFMTjUtbktVSlREcnI1RXdGRGx6NGR2N2FHNFg3VnZYdmY1OWczTzRtSjR4X2oxTG4tcTdHSnFUYTYzMXVyR0I2cEVCQ25kRjJxVXlGV2ZfcVZOZ2hEY0V4Y25wdTlCa3RuR1VPSnJEb3RoQ1JDMWpVb3BkZ25RRF9ZVnBGZUdCTURBaXZPU0VuVUF3UTVWUmZDUzYwaWpUd1ZqM2g0THM?oc=5",
+      "image": "",
+      "reflection": {
+        "verse_text": "Seek peace and pursue it.",
+        "verse_reference": "Psalm 34:14",
+        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
+      }
+    },
+    {
+      "id": "live-19",
+      "category": "Peace",
+      "headline": "Ukraine war briefing: Kyiv and Moscow accuse each other of multiple ceasefire violations as New Year’s truce ends - The Guardian",
+      "summary": "Latest report from The Guardian.",
+      "source_line": "LIVE • The Guardian • Sat, 02 Jan 2027 00:39:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMGNKUlZWei1Xcm1FbkdCazR4QkZDS2U5NzBSZTVZbV9GZFRfQ1JNUUpQTlJ1UWtEMWVJVFJPZFBmRTZJNXlRcEdSLThPT0F6RGtVUkV5NTFxSGZSQk0xQXkta1VUT1pzcWphdEN1N1QwblI2UUI0MFdzWldpb3JQdmx0OTRFbnZzQWcxc2pScTJTenVkeHhHdFY1aUtUUnkwSE4tMks3T3JBMzRFbEJUclRISnhOSUQzUkV0cGhyeGkxNERaV2tZVEI1dmF5MzY0bEpPTkkxWGdUWFZpRmZMeFZXQTlCb2YyV1FsX1Fn?oc=5",
+      "image": "",
+      "reflection": {
+        "verse_text": "Seek peace and pursue it.",
+        "verse_reference": "Psalm 34:14",
+        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
+      }
+    },
+    {
       "id": "live-20",
       "category": "Peace",
-      "headline": "Pope at Angelus: With Mary, let us say ‘yes’ to God’s gift of peace - Vatican News",
-      "summary": "Latest report from Vatican News.",
-      "source_line": "LIVE • Vatican News • Fri, 01 Jan 2027 11:15:28 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZlNJREl3LTUyQ1BnMGJHZEtGdlNUeXdnMW1HUFVsa000V3dLY3BNVmo0RWx3MkJDNk1XTXJLejgtSkZEd0V0NFg4NC16Zm9YYk5keklFYUNfYVVlSUdQQ2xBSmhKXzVGSWtCNF9pYzI5Z25VRWZVOUtRN3FzeXYxdFlGMXc0RzQ3T1lBdkpfT3RPRWJKSUYtTkFPZTJuOTRyamVzRE5IQ1dMVTA?oc=5",
+      "headline": "Eisenkot keeps military pressure on Gaza, Lebanon with eye on diplomacy - Al-Monitor",
+      "summary": "Latest report from Al-Monitor.",
+      "source_line": "LIVE • Al-Monitor • Fri, 01 Jan 2027 11:33:41 GMT",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOVZROV9idkozYTBXZnNTSmpXWnhYcVo0dGcyRHJJeG50LUQycm1UTTdBZHZWYTBocDBINzBxc3hZM0lsT09HMkd5VGhZMzN6Yld4RkdFaHF6cmJsNVdoZEgyRUtSa0MtVWw2cWF5ek5CSUJ1SGgtVDV2SnQwLU9WVjVSNjhIV2N3UlYwWnV2Y2dzNUM5MnpvMXdkeWlqMTJCS2VUMjZyVQ?oc=5",
       "image": "",
       "reflection": {
         "verse_text": "Seek peace and pursue it.",
@@ -298,10 +298,10 @@
     {
       "id": "live-22",
       "category": "World News",
-      "headline": "Turning 18 in the UK this year? You’ll never be able to buy cigarettes - WRAL",
-      "summary": "Latest report from WRAL.",
-      "source_line": "LIVE • WRAL • Fri, 01 Jan 2027 16:30:44 GMT",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNNTI5X2h0SkJHYU9fZzNnRkdZN0R1ZmtGd2FvOHFkeUUyN0xCb0xPRDRSY08ybHJGcVVETnVIZThpZGhoRm1ZU2tFSkVTUHhabnB5NElOWDBwS0ViaUlOa3BIbUQzSndHamdfNDNlX1NmSkFtMjVMX3ZFMFR4RVR4X1lXREJlVnphZWlLbVpmWUF2RE9SYlo2WFMzSUtwZw?oc=5",
+      "headline": "Britain enacts groundbreaking law to create a smoke-free generation - PBS",
+      "summary": "Latest report from PBS.",
+      "source_line": "LIVE • PBS • Fri, 01 Jan 2027 21:42:50 GMT",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZk50M2ZnMmtoeDBhRWF4SGhYanRSV0NUS2xLdUtJWHgzMGU5eERfUlQ3UGlNTmR2Rk1tQ3J4Rk80SDhYRnhtc0M1TmhUaWFUeXhna3RwUHpZdXladWtQclBORTZCRVdrT3MtMWZQemQwR2FibnpLeUMtOXZoMTBzTC15REVRUW1HTmNFMm9XRlI2Snh5UkxyWmZ5bi12Q01kWGIxNQ?oc=5",
       "image": "",
       "reflection": {
         "verse_text": "Seek peace and pursue it.",
@@ -312,10 +312,10 @@
     {
       "id": "live-23",
       "category": "World News",
-      "headline": "Here’s where things stand as US-Iran tensions rise again - AP News",
+      "headline": "A stark new year for Palestinians in Gaza as Israeli strikes kill at least 18 - AP News",
       "summary": "Latest report from AP News.",
-      "source_line": "LIVE • AP News • Fri, 01 Jan 2027 19:57:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZWpMUTg4UmxRMUlIMDdub0JsREJpVkNoQlRYVk1uYkM0TEtoNzVNYm5ha3ZQOFM5cnEyaXBySThkYThlZFZITFhwWkhWSFJsMjNzdUpKMWhQVDhRemxSdlIwSS1fZ3YyQmVtT1JyZ3ZyZkR4dy1BT3hzWjl1T2dwN3RUOWtySzIxdkpNZG1WSTVVdW4zMzZMemgtS1JhbFdQMDRF?oc=5",
+      "source_line": "LIVE • AP News • Fri, 01 Jan 2027 22:08:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNaFdfMHk3bGdxRDdoOV9pQ1JwUjZ1TVZnS0dQSkhGbU02Nl9Yd2Y0ejRGTFExbER0QVd3NDJMWVBnYXpxVTdRUzloRlNLRHBIXzBuQWZFd25KRm55RWphX2s4VVU3eU9Vb1pfWDNKSFB1Z0VOY3g0VXlQM0NKVzJhVk5EaVlFcmxwbFpETzJ5bHJCTGx2cDgwMU4tdWNaY2M?oc=5",
       "image": "",
       "reflection": {
         "verse_text": "Seek peace and pursue it.",
@@ -326,10 +326,10 @@
     {
       "id": "live-24",
       "category": "World News",
-      "headline": "Lebanon Says 24 Security Officers Hurt in Hezbollah Protests - The New York Times",
-      "summary": "Latest report from The New York Times.",
-      "source_line": "LIVE • The New York Times • Fri, 01 Jan 2027 18:40:55 GMT",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNX0JDSlFxbnBQUGVZRS11NVBxdVl0V0t1X3hUOGFYN1lYQnd1ak8taVc0WlF1ZHU0NW93ZWFMUmhsUHhSVkZGcmtGcTZod2ZKc0JOeEhlQkhKa1Rua1V5cGs0Z19ZbzBEMWxpUnRieUJyZG9YcGxIX1JrV2FwRldkaVloU3d2VmVqeFRjZkxiUzM?oc=5",
+      "headline": "Pope Leo XIV urges salvation for world dominated by 'worship of power' - Euronews.com",
+      "summary": "Latest report from Euronews.com.",
+      "source_line": "LIVE • Euronews.com • Fri, 01 Jan 2027 13:24:25 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVnVrVWRGbTNrdmN1cU5NNzhWRTRseDl1bkRpWlpiT1JYMEVVaUtWOGFlTUdZU2lhYlhOU2k4bWZMUGlmNEN4QzVsZy1YRUxXN25fMzRaUGZkYTBCREowUmExaGFrbTlEb3RDMnBCS21ISDRJMThoZU5nZUp1SWlVOWVpM09jNllrMFZ3QWZpWUJ6WEEwMkZJbmtWdm1TM1VlYTdyTTQzcm80ZzlFaUo4SU5DbWtDQ2o3?oc=5",
       "image": "",
       "reflection": {
         "verse_text": "Seek peace and pursue it.",
@@ -340,10 +340,10 @@
     {
       "id": "live-25",
       "category": "World News",
-      "headline": "Israeli attacks kill 20 Palestinians in deadly start to new year in Gaza - Al Jazeera",
-      "summary": "Latest report from Al Jazeera.",
-      "source_line": "LIVE • Al Jazeera • Fri, 01 Jan 2027 17:47:29 GMT",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQc29kVG5rRU5FVUhzUThnQW5Dano1N2p1djhZa1JfTzJXYTRTa19MeHRtN3J3MWtCRTZjZHRYN2FUQ3NtUS01WVhQY21CT1lhMjhmUHZRNlpzTFQ2N0ZVdkdBbVFraWdjX1lGdEFpSmhPT0ktaWVrTURyY0FhbmtpOEMyV2Fqd2N4TWhNUzI3RVpfMkx3cUJSTGpn0gGfAUFVX3lxTE1BWmdFV0luUXBkR24yWktrSGloUjR5bGN2ajZ4R1QxT2E5UVVmenBVXzhhRW1WV19pcXFQWTd4M3hMN3d2ckU2NHVZa1hmdzNLTlMzN1FfVllKS1RwczhuandudzhhOXpkUVU4M1MySnBsdlB5U1pnOHVUYXNaTFQxTEVXdlpCMlN6aG4yV3M3RTAzZzVDeGQzX3puUVRtOA?oc=5",
+      "headline": "Where things stand as U.S.-Iran tensions rise again - PBS",
+      "summary": "Latest report from PBS.",
+      "source_line": "LIVE • PBS • Fri, 01 Jan 2027 20:15:39 GMT",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWlI4U1NKYU9DaVJpU1hQLU1RWjJJb2pDQ1ZwY3p5dGRUczI4UUFONXlFREFVUHdtVF9uMUZtWWVncGt0TlpuZlpiVDVCSmlnNUFGcFptVnJLSE1lWmpVSFpZUHFXVk9sQzhtcThoTlFrQmVoeXl5Z2NoN3VDUDltTGtLeEpmMHFnTXJRamt3?oc=5",
       "image": "",
       "reflection": {
         "verse_text": "Seek peace and pursue it.",
@@ -354,10 +354,10 @@
     {
       "id": "live-26",
       "category": "World News",
-      "headline": "Victims of devastating Swiss bar fire gather to remember dead, one year on - Reuters",
-      "summary": "Latest report from Reuters.",
-      "source_line": "LIVE • Reuters • Fri, 01 Jan 2027 12:10:32 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYWU2TFNHbGR4VjkxNU9JcXdyaXJtSjhXQXduQmZBcDJ6RDJhblh6akxyVW5iVlNKYXpwM2N4T2NzNnRvUUNKckVjZ3h4Sm1hcEpac1BsTUM2ZldVdkItaGYxRlA0SklFaDRUS0tZRktpWHotMTZiQVNtOG9scjliZ1V6NEIxckR3Qnl1SFNkVHdMRjhSandEWkxGTllPb2Uta0N4U2FCUTQ3UXREZjRONUNwNA?oc=5",
+      "headline": "World welcomes new year with spectacular firework displays - follow live - BBC",
+      "summary": "Latest report from BBC.",
+      "source_line": "LIVE • BBC • Fri, 01 Jan 2027 12:22:43 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4zUEhqRFZQdXUxTGJrWjNOY1BTVkJpMzhvWlRzOFBOQ09iMlhjV1M0VTEzSEhRbVA0azQ0NzhxX2tReF9PdnREYzBnaUtsOXFaSFJEbDcwQzFtdjdDaW44?oc=5",
       "image": "",
       "reflection": {
         "verse_text": "Seek peace and pursue it.",
@@ -368,10 +368,10 @@
     {
       "id": "live-27",
       "category": "World News",
-      "headline": "From Kenya to South Korea to New York City, crowds ring in 2027 with fireworks and hopes for peace - WCVB",
-      "summary": "Latest report from WCVB.",
-      "source_line": "LIVE • WCVB • Fri, 01 Jan 2027 06:31:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcUUxOWpXOEFhY3RMeXBpNmlKczNJci0wRkJSTlFtQlZQOGRSUGdHSVgyQk9IU0JVbWNlWXo0UmVzRHdsR1A2Yk9LbXRfNnJJOGxDWnY3a0NfVUVja0wyZHBsZU93NlJ1alR6c2FlQW00WC1SQ1ZPYTRaSGNzY2diMTcwTjhEV2p4NGdZLVRHSDJnZFByS0ktT0Z3em5MVUk?oc=5",
+      "headline": "Survivors of Swiss New Year bar fire struggle to heal - Reuters",
+      "summary": "Latest report from Reuters.",
+      "source_line": "LIVE • Reuters • Thu, 31 Dec 2026 07:04:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSmpzdy1TeVFsaFY3MjlzQ1kxWVFsYXVWMFJIUERjSWJPN1NBY3JqNUVaaWl0ZlVhbFZRbndrbXJkZ0htanpFYWVNLWpLajhuZ0xkRFZGUnVOM1VWQUNSY0J1d1BnZTQzTmZPSm1aX0dCMTk1Qm55M2RIbXE1T3loOHFfaXJXbjNCMkJTRGZBTnRPMFUwOHh1OFY3LXl0cmc?oc=5",
       "image": "",
       "reflection": {
         "verse_text": "Seek peace and pursue it.",
@@ -381,34 +381,6 @@
     },
     {
       "id": "live-28",
-      "category": "World News",
-      "headline": "Pope Leo in New Year's message condemns recent slaughter of Christians - CBS News",
-      "summary": "Latest report from CBS News.",
-      "source_line": "LIVE • CBS News • Fri, 01 Jan 2027 14:06:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbC1VVnVJdkc3Sk9YYk9NWjBaTUQ2Zlp3Y09oWmlsRjNYMVFXdDNqdzR5enRyWEVQWGh6U0EyRDMtb3Q4d3ZQcU5KM3BnbS1aUFBxLWRNbmlwdmtxV3h5TkVNQ2xQSF9XYkFLWG9lVUNUVzh5NlBBVkM5d2IxSms1eFF1ekE3aXpTcXc?oc=5",
-      "image": "",
-      "reflection": {
-        "verse_text": "Seek peace and pursue it.",
-        "verse_reference": "Psalm 34:14",
-        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
-      }
-    },
-    {
-      "id": "live-29",
-      "category": "World News",
-      "headline": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says - CNBC",
-      "summary": "Latest report from CNBC.",
-      "source_line": "LIVE • CNBC • Thu, 31 Dec 2026 16:18:46 GMT",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOVhQeXdiOFFnMng4TEFROGJIaS1UMUdRd1JaQUNpY3ZQVWtscGVaTGdCVXR2d1NSWTBqMDVlb0t0Mm5ySHF2N3VkMV9aNmpsTHZTY0FpU3IwUjRGbk40ZmlQNXFFTmNhU043c1JMM0EyRlRkamlZcGhZZHEyLXRSYjRXa07SAYoBQVVfeXFMTkFQWTBsM1p5Q2xDeVYzbFgxNmNMYTQwN2xzQUlyZHJZdU9CZ2JibWJzcE8yNFdiM2xpRmh2ZHdOLWdYV0xLUUJ1WEpQQmJubWpyU1dsR0ZnNmpQZGprNDg4UF80eTFVYjlnOGZtcFhEZkNPUkVmTjhQa0VWMFh2bTB1eEpRNWlhWlB3?oc=5",
-      "image": "",
-      "reflection": {
-        "verse_text": "Seek peace and pursue it.",
-        "verse_reference": "Psalm 34:14",
-        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
-      }
-    },
-    {
-      "id": "live-30",
       "category": "World News",
       "headline": "Germans debate ban after fireworks kill at least two over New Year - Euronews.com",
       "summary": "Latest report from Euronews.com.",
@@ -422,54 +394,12 @@
       }
     },
     {
-      "id": "live-31",
+      "id": "live-29",
       "category": "World News",
-      "headline": "Burst of diplomatic activity on Iran as US reportedly mulling renewed strikes - The Guardian",
-      "summary": "Latest report from The Guardian.",
-      "source_line": "LIVE • The Guardian • Fri, 01 Jan 2027 20:35:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB2RW5DVTh1QTNlUm5heldDNTE5cUl5VlptOWRvR1gtNDRtNjJ5X3k3RTd1MW5hOXEtaHczNElPQVBYczdkY181ck5IZTZEQm8teWhZandVNGFqYld1bEFBRWtETFdUWmNfenJwZ085azZBRWhOXzRyX3N3?oc=5",
-      "image": "",
-      "reflection": {
-        "verse_text": "Seek peace and pursue it.",
-        "verse_reference": "Psalm 34:14",
-        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
-      }
-    },
-    {
-      "id": "live-32",
-      "category": "World News",
-      "headline": "The year ahead: What the world can expect in 2027 - NPR",
-      "summary": "Latest report from NPR.",
-      "source_line": "LIVE • NPR • Fri, 01 Jan 2027 05:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1vcUFSRmt1NVpqOUE0bWFRRDZYd0lBRjF3UVJJbG9hSWhES1hscXlMUFgteENXSlRxS0lRX1U5YU1pYU9BX0pzdDFoSW4xM1gxbWVHR205RDF0ZEczbDg2N0tleVYzMDJET1V1TGY1VmlncWdC?oc=5",
-      "image": "",
-      "reflection": {
-        "verse_text": "Seek peace and pursue it.",
-        "verse_reference": "Psalm 34:14",
-        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
-      }
-    },
-    {
-      "id": "live-33",
-      "category": "World News",
-      "headline": "VIDEO: Hong Kong's largest-ever drone show lights up night sky - ABC News & Headlines – Australian Broadcasting Corporation",
-      "summary": "Latest report from ABC News & Headlines – Australian Broadcasting Corporation.",
-      "source_line": "LIVE • ABC News & Headlines – Australian Broadcasting Corporation • Wed, 30 Dec 2026 23:10:54 GMT",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOV0lxMlVsZ3JUMjdsOXNGWmRKYmFpWEFYVVRHcjVOQnpqelg0YkZzNng3Q2ZCRG93a3RZN3ItbkpyQjQ2TkQ1a1R5Z1RmS2RSeDdjX3pCUVJmY01nVFlUREl2TTZPbUNNMzZaWGRWbll2bWlVSHlNeGZjQ1kxVEJrRUlWMzV3SXY4bUdhX0NLdFdQMU9GUXpaeThrWWVpVW5jaVVicGN4QQ?oc=5",
-      "image": "",
-      "reflection": {
-        "verse_text": "Seek peace and pursue it.",
-        "verse_reference": "Psalm 34:14",
-        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
-      }
-    },
-    {
-      "id": "live-34",
-      "category": "World News",
-      "headline": "Storm Éric slams France, snarling holiday travel with wind, rain and snow - AP News",
+      "headline": "Russia and Ukraine enter 2-day New Year’s ceasefire and swap hundreds more prisoners - AP News",
       "summary": "Latest report from AP News.",
-      "source_line": "LIVE • AP News • Fri, 01 Jan 2027 18:34:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUV9iajRFUzJtMTZZQ0ZoaXF6Z3BVN0IxeVU0VXU1NXFJYnlDM2RIRjRyc1VoRGVKQWd6ZDA1a2Z2Q2xhemc2QldXVE80RnpibWZnb0wwRjBabExIaHdnQm9TVDN2a1Fyb0RPWVhrMEJJSUlfQkRSTDhlTEQ4Nm1adURoLS10YlpUT3VRUEZtd0t5Z1Z5Qi1mblJPZTliQTZ5?oc=5",
+      "source_line": "LIVE • AP News • Fri, 01 Jan 2027 07:13:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVC1BZzFBYkJaa1Q2TE15WVdXdkF4M0ZIZWFUS3BYMlQzSkVzSUxKaEhQeGVGdlRVdEFub0g2YzU0MnJmN1Q5SkdZd3AtQkFvNTN1MHp4elkyY0h5WnpJVUFsZEplUUpYZllFR3BHYm84UmZiOWdJV2lIekUtUzNKLUFMRDU0ZkJKc2c1YlF5NGlJZFBYNmdZbDFTdHdVY1pCZXgxUXd5bXpRQQ?oc=5",
       "image": "",
       "reflection": {
         "verse_text": "Seek peace and pursue it.",
@@ -478,12 +408,12 @@
       }
     },
     {
-      "id": "live-35",
+      "id": "live-30",
       "category": "World News",
-      "headline": "Natalie Harp Spotted Huddled With Trump on Florida Break - The Daily Beast",
-      "summary": "Latest report from The Daily Beast.",
-      "source_line": "LIVE • The Daily Beast • Wed, 30 Dec 2026 23:17:28 GMT",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNUlvR3FKQjNxWjd5bHpmVlBPa2dDRlI1S1psVV9OTHVtekpXNkFTUzJyQ3RGcjFHenVVcFB2akNrOEpBSzZjM09peHU4OFBHNW5wd0hUOU5faW9VUHA1Nk9EbENyejdoNVg2UzBhRU9VZGItMjVPN19ZV0V5VjZsc1BMSnNsWFFxQ2JsYTRURQ?oc=5",
+      "headline": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says - CNBC",
+      "summary": "Latest report from CNBC.",
+      "source_line": "LIVE • CNBC • Thu, 31 Dec 2026 16:18:46 GMT",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOVhQeXdiOFFnMng4TEFROGJIaS1UMUdRd1JaQUNpY3ZQVWtscGVaTGdCVXR2d1NSWTBqMDVlb0t0Mm5ySHF2N3VkMV9aNmpsTHZTY0FpU3IwUjRGbk40ZmlQNXFFTmNhU043c1JMM0EyRlRkamlZcGhZZHEyLXRSYjRXa07SAYoBQVVfeXFMTkFQWTBsM1p5Q2xDeVYzbFgxNmNMYTQwN2xzQUlyZHJZdU9CZ2JibWJzcE8yNFdiM2xpRmh2ZHdOLWdYV0xLUUJ1WEpQQmJubWpyU1dsR0ZnNmpQZGprNDg4UF80eTFVYjlnOGZtcFhEZkNPUkVmTjhQa0VWMFh2bTB1eEpRNWlhWlB3?oc=5",
       "image": "",
       "reflection": {
         "verse_text": "Seek peace and pursue it.",
@@ -492,7 +422,7 @@
       }
     },
     {
-      "id": "live-36",
+      "id": "live-31",
       "category": "World News",
       "headline": "Rome's stunning, death-defying New Year's tradition - BBC",
       "summary": "Latest report from BBC.",
@@ -506,7 +436,49 @@
       }
     },
     {
-      "id": "live-37",
+      "id": "live-32",
+      "category": "World News",
+      "headline": "Storm Éric slams France, snarling holiday travel with wind, rain and snow - AP News",
+      "summary": "Latest report from AP News.",
+      "source_line": "LIVE • AP News • Fri, 01 Jan 2027 18:34:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUV9iajRFUzJtMTZZQ0ZoaXF6Z3BVN0IxeVU0VXU1NXFJYnlDM2RIRjRyc1VoRGVKQWd6ZDA1a2Z2Q2xhemc2QldXVE80RnpibWZnb0wwRjBabExIaHdnQm9TVDN2a1Fyb0RPWVhrMEJJSUlfQkRSTDhlTEQ4Nm1adURoLS10YlpUT3VRUEZtd0t5Z1Z5Qi1mblJPZTliQTZ5?oc=5",
+      "image": "",
+      "reflection": {
+        "verse_text": "Seek peace and pursue it.",
+        "verse_reference": "Psalm 34:14",
+        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
+      }
+    },
+    {
+      "id": "live-33",
+      "category": "World News",
+      "headline": "Hong Kong welcomes 2027 with the largest fireworks display in its history - Euronews.com",
+      "summary": "Latest report from Euronews.com.",
+      "source_line": "LIVE • Euronews.com • Thu, 31 Dec 2026 17:59:33 GMT",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdk9ybEFVVENkT05Ickk5N0JaNFh3N041MDlKbndlVFM0SzFHakpqX3RZMm9zd0JyM2dCRjFJUks4QVlVc3owV2sxTThUY0liMTJUUEl5MkVjdmJtdHFaZG96MFVkanVydFRBWE9SS3pvMFlodjV1SWk4T1ByaW5UUFB0ZlJXNC1Mb18zR211MS1jZzBmdXd6N2dSdmFPc04zMjBNSElKYWtVemtQMVE?oc=5",
+      "image": "",
+      "reflection": {
+        "verse_text": "Seek peace and pursue it.",
+        "verse_reference": "Psalm 34:14",
+        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
+      }
+    },
+    {
+      "id": "live-34",
+      "category": "World News",
+      "headline": "Iran latest: US has resumed strikes, Donald Trump confirms - Sky News",
+      "summary": "Latest report from Sky News.",
+      "source_line": "LIVE • Sky News • Sat, 02 Jan 2027 01:19:42 GMT",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRjRza3hHblVCb3oyYVIzd2Z5US1YdTNGcjVoS2pEZXVUa2FfQjA4VjQydXZadGsyODFzNWJDMDVxR19YQXFoR1BxaWRXN3kwdE5lRlZGUFRFQm9EbjhWZ3FndFJEUXJCNF90MktFU21HS2hnS1pHenVGYmI5TWNqSGRjTFFWZXBMbzAxTzlGTDN6cVo0QmdkWktYOFdpX2c?oc=5",
+      "image": "",
+      "reflection": {
+        "verse_text": "Seek peace and pursue it.",
+        "verse_reference": "Psalm 34:14",
+        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
+      }
+    },
+    {
+      "id": "live-35",
       "category": "World News",
       "headline": "China’s Xi strikes a different tone in New Year address after Trump’s Taiwan remarks - The Independent",
       "summary": "Latest report from The Independent.",
@@ -520,7 +492,21 @@
       }
     },
     {
-      "id": "live-38",
+      "id": "live-36",
+      "category": "World News",
+      "headline": "Iran to Host Talks With Regional Powers as Trump Weighs Strikes - The New York Times",
+      "summary": "Latest report from The New York Times.",
+      "source_line": "LIVE • The New York Times • Fri, 01 Jan 2027 20:11:27 GMT",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVnRnYTB0TnlyNTRTand4ZjlZSGhxU3RrbUhNeUNmTkdoeHhDRnktdUg3MzRKM2VGdU1LMGVYWjh3VjBfTl9lOEVBc1hvUFdJSzNmdi1GWDIyX1ROVW9uMnpzblNTY0FOYnYyc1ViWFNhZDdBaElkTWtXeEQ2NXpMSTI3N3plQ0d6LXBiMGdsTTVGRUJOX3kxZkhKdlZkNDQ?oc=5",
+      "image": "",
+      "reflection": {
+        "verse_text": "Seek peace and pursue it.",
+        "verse_reference": "Psalm 34:14",
+        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
+      }
+    },
+    {
+      "id": "live-37",
       "category": "World News",
       "headline": "Cuban drones could reach Mar-a-Lago, Trump says - The Hill",
       "summary": "Latest report from The Hill.",
@@ -534,12 +520,26 @@
       }
     },
     {
+      "id": "live-38",
+      "category": "World News",
+      "headline": "'History will judge', Macron says in final New Year address - Euronews.com",
+      "summary": "Latest report from Euronews.com.",
+      "source_line": "LIVE • Euronews.com • Fri, 01 Jan 2027 05:57:02 GMT",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQNUVHcFRuWk1VcklPaDVOMkRxRk8tYlVCd0Q4REtwY05vbVVXMjNjRnBfSDdCR0YwaFNMVjlibHlURGRIYkxoblpHMHRQSDJ4MU5Wa21SQ0VfNkJDbU9RMjhMLW5DaWI5RTRxYy14MXRraUtBX2MzM2t2Y2xJUS01aGVuM05zODJ2Si11dkFPYnF2d0tHT3RaQ1pETG0wUDJaVGVEd0wwcGhQdTZJTnlQT1FGeUViTmpVZzQ2UnpvRmFzd2NQ?oc=5",
+      "image": "",
+      "reflection": {
+        "verse_text": "Seek peace and pursue it.",
+        "verse_reference": "Psalm 34:14",
+        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
+      }
+    },
+    {
       "id": "live-39",
-      "category": "New York",
-      "headline": "Box Truck Explodes in Lower Manhattan, Injuring 8 - The New York Times",
-      "summary": "Latest report from The New York Times.",
-      "source_line": "LIVE • The New York Times • Fri, 01 Jan 2027 17:57:48 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQnE1Z2ViT082RkZwbGFZZ1RlUmIwV3NjQ2daYzJNQ1BuOHdQbGs0LXFNT3JNVzN6Vk9oTVFtMWRGWGhSc0NiNFhmakVUNGN3ZmJIU1FFcTJyQUVmV0Y1aTRwa3RmQm9uZmlhT21GSDBKVkR0amhTYjZBZVV5OTBSemRFdFZEZHRz?oc=5",
+      "category": "World News",
+      "headline": "Iran jails French-Iranian dual national over January protests - rights group - Iran International",
+      "summary": "Latest report from Iran International.",
+      "source_line": "LIVE • Iran International • Fri, 01 Jan 2027 21:48:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8xSjctblZsbUtJRUhNa0dMWm0ydjdCWXAwd3VZckh5Y2tEbk03bzg0NThobGEwWnFEcjg4RWNLM3lBMDdFM1NMTzU2Snpia0p0UVE?oc=5",
       "image": "",
       "reflection": {
         "verse_text": "Seek peace and pursue it.",
@@ -549,6 +549,62 @@
     },
     {
       "id": "live-40",
+      "category": "World News",
+      "headline": "Iran issues vehement threat to US as Trump renews strikes: ‘Unprecedented global economic crisis’ - New York Post",
+      "summary": "Latest report from New York Post.",
+      "source_line": "LIVE • New York Post • Fri, 01 Jan 2027 23:19:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWnN6Yi1rX3NQSUlINFdHV3N2WEU5bzZGR0Q2enNxU0hqUThoc3Awcm11UEFqX1FneGVnY3d3amloUzcwU1lCa3pILUdpR1VNemUzcUZTbGxJTWVmWEJfazJRUjNjNUJOQUhSN3FNb1VrY1QtS1VxdktobGFva1ZYVy1VU1dxYkpSRDZhVjFWRkhvVG1wdjNjWDV4dXM?oc=5",
+      "image": "",
+      "reflection": {
+        "verse_text": "Seek peace and pursue it.",
+        "verse_reference": "Psalm 34:14",
+        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
+      }
+    },
+    {
+      "id": "live-41",
+      "category": "New York",
+      "headline": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1 - CNBC",
+      "summary": "Latest report from CNBC.",
+      "source_line": "LIVE • CNBC • Fri, 01 Jan 2027 11:00:01 GMT",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSmdYUl9iaXhuS2U0R2ppVy1rZkNPbGRaWS1sUXVLRS16MkQwQTVBUW1FdFRZR1lxTDRvRjh5VGhqOWx1X1FNWnkxOGhFV2hrc3RwVGNGNDdWUWJZR0tEQ0t3X0FzeGhzdkJka0ZfX0JHTjVCNkpKTHBEaFE3c2FFaUxPa2d1NlQ5YTRtMdIBkgFBVV95cUxPNHhfTWEwdjhEZFdmOXJxQ0V0QmlsNVVyaDJrVGNjOGZ3WlpCbERIQlBGLUczWEZmaXBtWmJUcmpqQjVRQVpJYmEwOXAwLXkyUXZHVlJUZm9oYTJZMTgxT01qc1Zla2tZT0lLWVlXN2FWTlFnNF9YWkRTdzhqOXJxUEUxVnNwM0cxeHNMeS1GOHE2dw?oc=5",
+      "image": "",
+      "reflection": {
+        "verse_text": "Seek peace and pursue it.",
+        "verse_reference": "Psalm 34:14",
+        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
+      }
+    },
+    {
+      "id": "live-42",
+      "category": "New York",
+      "headline": "Kuwait says it is intercepting missile attacks from Iran. - The New York Times",
+      "summary": "Latest report from The New York Times.",
+      "source_line": "LIVE • The New York Times • Sat, 02 Jan 2027 01:58:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeEtkNlB0bFZzLXZwR1UwUkpZQU0ybGFBbGxkYU00OTBfQng4OW9mWTdiTDQyUXJ5dVk2dXVOOHRqd0FBU3dKWFdCS2JNb2N5SXowa1ZNdUp5QVgxVXI2YjZMSmJXQUN4czRUTkxHRF9jY2hGZGEtTURlNlZJRThZNlhYejJmUmxyWUN0X25mQ0ZsdFJPOE5OYXJLY2t1U1RqMnpFYzY1QThDTVlNTzdvZ3N3RTBXQnhPdVVtN0E2bUhueDA?oc=5",
+      "image": "",
+      "reflection": {
+        "verse_text": "Seek peace and pursue it.",
+        "verse_reference": "Psalm 34:14",
+        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
+      }
+    },
+    {
+      "id": "live-43",
+      "category": "New York",
+      "headline": "Box Truck Explosion in NYC Leaves 8 Injured - The New York Times",
+      "summary": "Latest report from The New York Times.",
+      "source_line": "LIVE • The New York Times • Fri, 01 Jan 2027 21:46:13 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQnE1Z2ViT082RkZwbGFZZ1RlUmIwV3NjQ2daYzJNQ1BuOHdQbGs0LXFNT3JNVzN6Vk9oTVFtMWRGWGhSc0NiNFhmakVUNGN3ZmJIU1FFcTJyQUVmV0Y1aTRwa3RmQm9uZmlhT21GSDBKVkR0amhTYjZBZVV5OTBSemRFdFZEZHRz?oc=5",
+      "image": "",
+      "reflection": {
+        "verse_text": "Seek peace and pursue it.",
+        "verse_reference": "Psalm 34:14",
+        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
+      }
+    },
+    {
+      "id": "live-44",
       "category": "New York",
       "headline": "Giants claim Carson Wentz off waivers: New York adds QB depth behind Jameis Winston - CBS Sports",
       "summary": "Latest report from CBS Sports.",
@@ -562,68 +618,12 @@
       }
     },
     {
-      "id": "live-41",
-      "category": "New York",
-      "headline": "Carson Wentz will be Giants’ third quarterback - Big Blue View",
-      "summary": "Latest report from Big Blue View.",
-      "source_line": "LIVE • Big Blue View • Fri, 01 Jan 2027 21:35:04 GMT",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPMWF1VlZUNGVQY09wWUowYnRfR3ZwcS1EdkJURzdicHhYSWVCNEVHb256YWdaSFJtcUh6ejRyX1pPV2pkTVBRU3R1N29qczZuTE1lalFVM0p1WHJmckNIUGVNenI5RzJ5cWFIaldCWWNFOXd0UFFqcHpYRFdKZWQ5RzdYWlR4ekM2aTBocEFoNGRrMTFlVmRVU3B6SldJTVVkV2oxMmF2VGJYZ3V5bkxOYjhCWXZkQ1RGOHNKR3BmcTA2THMybEdNNkUwRXMwUVhVMHNWZ21Tbw?oc=5",
-      "image": "",
-      "reflection": {
-        "verse_text": "Seek peace and pursue it.",
-        "verse_reference": "Psalm 34:14",
-        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
-      }
-    },
-    {
-      "id": "live-42",
-      "category": "New York",
-      "headline": "Giants claim QB Carson Wentz off waivers from Vikings - ABC7 New York",
-      "summary": "Latest report from ABC7 New York.",
-      "source_line": "LIVE • ABC7 New York • Fri, 01 Jan 2027 21:25:49 GMT",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZHZUQ0l1X3BpXzUzR2x3MHFRa1dMdUluVVI3ZmFsT2hTTVlvY2o0TjVWWnI1OThmVFdEMG45dy1SbG5JTE54czhHVXZmemhLTGY1ZlAyUmJ1a0FRZjZoNk1KLWg5MVgzeTBBS2c4NUV4TWt3WjZnTWpQTzRoMk1JREJMOWhrcHB5UWdUdFdLYkg?oc=5",
-      "image": "",
-      "reflection": {
-        "verse_text": "Seek peace and pursue it.",
-        "verse_reference": "Psalm 34:14",
-        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
-      }
-    },
-    {
-      "id": "live-43",
-      "category": "New York",
-      "headline": "Man carrying ammunition stopped by police in Times Square on New Year's Eve, guns also found in car - ABC7 New York",
-      "summary": "Latest report from ABC7 New York.",
-      "source_line": "LIVE • ABC7 New York • Fri, 01 Jan 2027 21:10:19 GMT",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNS3lFbjVGWTdOMVJSeU93NHZWelBJOS1vZkRHdTB1UEJDaGlLMC1KYjA2dGcwUVZNWkcyNUR3TlFabTU3aHlwOTRxY3ptX1h2bmFQSFpFWi05ejdUS1J0U3NlWTVuY21wa0ViaDk2SGhLVVc2TE9laHRBTTVrTmdNQXJzeXc5LUZwZnVCb1N6NllZYXB6SDVFU1NTbnhRQWRhZzdCUGhOTVJQNVFzSW1WcF9ONmU?oc=5",
-      "image": "",
-      "reflection": {
-        "verse_text": "Seek peace and pursue it.",
-        "verse_reference": "Psalm 34:14",
-        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
-      }
-    },
-    {
-      "id": "live-44",
-      "category": "New York",
-      "headline": "New Year’s 2027: Celebrations Around the World - The New York Times",
-      "summary": "Latest report from The New York Times.",
-      "source_line": "LIVE • The New York Times • Fri, 01 Jan 2027 06:58:08 GMT",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOY2c2VDBxa0hSblUxYUpJZl9uek1uTThlSHAxREF3a2xtVktGbFVNT3lsNlpackJWQkNHMUM2eEJxb1JYMko3SWRhRkc3c1lVRzFzVndfOC1jaWpGOVpLN0NlTlhjZHl2RXNTeWZJME56TDUzVi1FSUFTWnB1TTFHeTI2ZlBVNzA?oc=5",
-      "image": "",
-      "reflection": {
-        "verse_text": "Seek peace and pursue it.",
-        "verse_reference": "Psalm 34:14",
-        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
-      }
-    },
-    {
       "id": "live-45",
       "category": "New York",
-      "headline": "WATCH: Ball drops in New York to celebrate the 2027 New Year - WTOP News",
-      "summary": "Latest report from WTOP News.",
-      "source_line": "LIVE • WTOP News • Thu, 31 Dec 2026 23:31:59 GMT",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPczVxZzBlVnVzXy1WMklXUlZ0ZWQ3TFczVDJjN2tfMTZ1TkxpRE5BQkNJeEkyT2ZxdDNFNVBwUEptUnBpTXRpVktZeUg0NGtFempNS1psVng2aWtEV0VkOU1aYTFmT015Y1VKTTlCOVpoLThjLWgyQ084bzlhdGVDNm9rczZsWkRPeVBmT0liWmlqWE1aN1E2MUEzcUJ3Zkdv?oc=5",
+      "headline": "Giants place J.J. McCarthy on injured reserve in telling move - New York Post",
+      "summary": "Latest report from New York Post.",
+      "source_line": "LIVE • New York Post • Fri, 01 Jan 2027 22:04:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNlpfcS1TajJfYVduWnJyUWJUcnV6RHd0cjVUbTVGS3RHaEYyQXMya2NITTJhRzE0c0ZnelR5MFN2MzdNRXBZSVRnM1FJUk90ZVJvWUpqa0JsYldnSHA1emRyY3RJQWlpTVU1cFpRd0M0ZVJZN0E4Y0JIcHN4UVJ1MDVPb0F4U1M3OHN5RE9tSDFYQ19sQzZSWjZlUGkxOC1tS0dZ?oc=5",
       "image": "",
       "reflection": {
         "verse_text": "Seek peace and pursue it.",
@@ -633,6 +633,20 @@
     },
     {
       "id": "live-46",
+      "category": "New York",
+      "headline": "Giants vs Cowboys: 4 Bold Predictions for New York Giants’ Week 17 Matchup at Dallas - Yahoo Sports",
+      "summary": "Latest report from Yahoo Sports.",
+      "source_line": "LIVE • Yahoo Sports • Sat, 02 Jan 2027 00:22:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQR2ZLbUdMWUJYRFZhQjZZOUxyQmlZSFU4X3NYQ0xwU2NzYTZjQkRsSVJLYzZVbDdGMEZwZHRPU0ZfRVc5cWxJWnVweHdaZnJPZndTVGwzdldZdWRPU1UyNFlTQmhrWGlORjNYNUE3TEJpQ0ZWOVFxSkVZR1lUTkZYNHZFQQ?oc=5",
+      "image": "",
+      "reflection": {
+        "verse_text": "Seek peace and pursue it.",
+        "verse_reference": "Psalm 34:14",
+        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
+      }
+    },
+    {
+      "id": "live-47",
       "category": "New York",
       "headline": "Mamdani’s first year: what the New York mayor delivered on – and where he stumbled - The Guardian",
       "summary": "Latest report from The Guardian.",
@@ -646,26 +660,12 @@
       }
     },
     {
-      "id": "live-47",
-      "category": "New York",
-      "headline": "NYC Mayor Zohran Mamdani introduces cats Lovey and Dovey at Gracie Mansion - ABC7 New York",
-      "summary": "Latest report from ABC7 New York.",
-      "source_line": "LIVE • ABC7 New York • Fri, 01 Jan 2027 16:00:51 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPU01rMFh0dFBQeVE2UXVNWjdMQmFkUUNiUkJxYVZRR2FFdGZEdUV4SDEzX012a1dtUDRSMldXOW1PUFQwYVFPTEdFbHNQbk9WazBSckw4Si1iQTdjSW9Gb2dCMUhuZFVTeV9ZYXp5NzU1cmlpTEU4X1FHN01OMFZKU2xJN3pEd1c1VExvNTNhSWktTEZLcHlWY1laRVZKSElyZ2Vn0gGoAUFVX3lxTE9CX25rMG5ldjRwQU0xRDBCblJTV3lhdHpsanNseXk2dUUyV0htNW5CUXpmVU1uOUZwN1AtLTVON3UxT3Bfb3h1VURLNnYybnUzbkRPaURuY0w3MkJUX2J4U0NvZ0hESTRNRm42LWxoRUZvcFpLaEE0dGpiUHlFemRtcXkzcmpRVmU0MUhIcDdiNTBLRVRuXzFfelFNendUdGpvX2V2UzFHNQ?oc=5",
-      "image": "",
-      "reflection": {
-        "verse_text": "Seek peace and pursue it.",
-        "verse_reference": "Psalm 34:14",
-        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
-      }
-    },
-    {
       "id": "live-48",
       "category": "New York",
-      "headline": "Mamdani introduces new cats, Lovey and Dovey - The Hill",
-      "summary": "Latest report from The Hill.",
-      "source_line": "LIVE • The Hill • Fri, 01 Jan 2027 18:10:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9reTB5V0MxWFpRRFlva1hxT05wRGtoUTFrSjV2VzF2Z3hhZ2JzY3VkNVo2WklrTWF3Y2x1U1Y5RkhTMG9qU2R0dC1ScWtWRndyTDBBX1pBa3FKOTZxR09yenozNENwSTNvc0g2amF1Y0tNZXA5UGVoNEtn0gF_QVVfeXFMT2VxeW9UQko3MEZTY0pZQ0tFNTVtdzJXc0d4UGZ3UWN0U18zejN2NnpVdXFGT3JwM2xvbGt5X1dMMF8zNjdhWDNQb2FFZF8wd09uN3pXTjlZekttSFZ1cVhWQ2g5Q2FaZVFiNG9semFCMHZfMEV6NW9pMmo2RWFKWQ?oc=5",
+      "headline": "Zohran Mamdani Adopts Cats Lovey and Dovey After Months of Allergy Treatments - The New York Times",
+      "summary": "Latest report from The New York Times.",
+      "source_line": "LIVE • The New York Times • Sat, 02 Jan 2027 01:22:23 GMT",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9DMjBZajY5MjV0N2h6TERlanZ3OW9JZDROWlRXTHVyTmZaNVpzbko4MEFpeGNCZVZnY05LaWx2bFVBNFpHVTVvb1Zad2FaQnk2OE5tck9vUHlxOUpBdU9UUUlSOHZjSnh4X19EQ2FWMEtzTG9vU2V2cHFFT1RiZw?oc=5",
       "image": "",
       "reflection": {
         "verse_text": "Seek peace and pursue it.",
@@ -676,10 +676,10 @@
     {
       "id": "live-49",
       "category": "New York",
-      "headline": "Rangers Agree to Terms with Joseph Veleno - NHL.com",
-      "summary": "Latest report from NHL.com.",
-      "source_line": "LIVE • NHL.com • Fri, 01 Jan 2027 15:20:41 GMT",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1TTmFrLUtJdHJUZlNMRWlpZnFjSHBoRkd1WTJ0N0Q1R3RsRkNfSm5EaGV6NDJhODFuVlV5WkJybldoMWU4X0dZeEJwNnNYLTVKUklOcGpiUjlIWDNNbnI5TXJna2VWVEVreC1EVXpFblQ2YUlLSUVweEsxWjZYMTA?oc=5",
+      "headline": "A Year After Mamdani's Election, Who Speaks for Jewish New York? - Haaretz",
+      "summary": "Latest report from Haaretz.",
+      "source_line": "LIVE • Haaretz • Fri, 01 Jan 2027 14:47:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOaGZ2WUZudm83T0VPOHhjQ3VtM2N5VmE4SE5pM0F5YXRSVVE0TmUtN0s1ajVMVk1JYzktUEFJelAxWlVnN0FQYWRieUl6a182TFlKVnoyMmhBQjd3M2ZwaXZEZlhpTGQtR0pEbkN4ajdOS0NkNG5YRVpXaWtCQlpIZDhvMFI4LTNPY2dpQzE4WWxQTF9ZOUdFOGhzdDNnRmV5aEhyVEwtWmxuWVE2TkZWZzZVYl9hWkcxMm84c0Jja1FIeHNBSHdsXzl3ZEczUGJKTkFNQWtESlpGRnJScUR5SG5Xd0RKNlpfRUVrblZXZWNnUXhtMm5kd0t6amFjZw?oc=5",
       "image": "",
       "reflection": {
         "verse_text": "Seek peace and pursue it.",
@@ -689,6 +689,20 @@
     },
     {
       "id": "live-50",
+      "category": "New York",
+      "headline": "Isles Day-to-Day: Practice Updates Jan. 1, 2027 | New York Islanders - NHL.com",
+      "summary": "Latest report from NHL.com.",
+      "source_line": "LIVE • NHL.com • Fri, 01 Jan 2027 19:18:04 GMT",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNYzNmbDJ5SlAzeFJ5LWsyLTdQNFdwOHhQT0hVMi1mdW1vYUhtalBCbkZLNUdUT1AzalRLZHZXbUFLVVR2MnNpYklucXdNcGhRQnJDS283WHBoVFFrUW1UWWYxYkxVZEdGRktXbVo1REE0V2VEQTFNcmd6V015alRGNURTNm1Sdw?oc=5",
+      "image": "",
+      "reflection": {
+        "verse_text": "Seek peace and pursue it.",
+        "verse_reference": "Psalm 34:14",
+        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
+      }
+    },
+    {
+      "id": "live-51",
       "category": "New York",
       "headline": "New York Rangers, Joseph Veleno agree to a 2-year contract extension - The New York Times",
       "summary": "Latest report from The New York Times.",
@@ -702,26 +716,12 @@
       }
     },
     {
-      "id": "live-51",
-      "category": "New York",
-      "headline": "New York Rangers Recap: Laffy New Year - Blue Seat Blogs",
-      "summary": "Latest report from Blue Seat Blogs.",
-      "source_line": "LIVE • Blue Seat Blogs • Fri, 01 Jan 2027 14:24:56 GMT",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWldubGVaNWc4c24tYVBVemFaMkhJcjJKY2JyNmhtbkd0YTcwWFRlYlpaeU5wamVjRXhrWi1EanlqbTdYa3JLdi1weUdJUTlsMkJJeldpYVFlbWVhRnRVaFU4TXF1eTVVaEx1RW0yWVpnYW5ZRDBuUjB3TE0zOVBOXw?oc=5",
-      "image": "",
-      "reflection": {
-        "verse_text": "Seek peace and pursue it.",
-        "verse_reference": "Psalm 34:14",
-        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
-      }
-    },
-    {
       "id": "live-52",
       "category": "New York",
-      "headline": "Truck explosion in New York City injures eight people - BBC",
-      "summary": "Latest report from BBC.",
-      "source_line": "LIVE • BBC • Fri, 01 Jan 2027 20:38:39 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBxY294dmdYZlRjaEhLb0ppdXFOSFdCVEYzVmEydWR4TWV5SmdkaUFiZ2h2Sm8zRmRmVEF5SVpRcGVpQVNYUExUNDlESmk1dWRYZjR4ZExidEZidzg?oc=5",
+      "headline": "Rangers Agree to Terms with Joseph Veleno - NHL.com",
+      "summary": "Latest report from NHL.com.",
+      "source_line": "LIVE • NHL.com • Fri, 01 Jan 2027 15:20:41 GMT",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1TTmFrLUtJdHJUZlNMRWlpZnFjSHBoRkd1WTJ0N0Q1R3RsRkNfSm5EaGV6NDJhODFuVlV5WkJybldoMWU4X0dZeEJwNnNYLTVKUklOcGpiUjlIWDNNbnI5TXJna2VWVEVreC1EVXpFblQ2YUlLSUVweEsxWjZYMTA?oc=5",
       "image": "",
       "reflection": {
         "verse_text": "Seek peace and pursue it.",
@@ -732,10 +732,10 @@
     {
       "id": "live-53",
       "category": "New York",
-      "headline": "$55.1 Million In State Funding Announced for New York City Homeless Housing Projects - New York YIMBY",
-      "summary": "Latest report from New York YIMBY.",
-      "source_line": "LIVE • New York YIMBY • Fri, 01 Jan 2027 12:30:55 GMT",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONF90VVk5N01haGVGWU1mZ2Nhcnl5Tlk2el9MWHZSWGFkX0hON0FlV2lfRHJocHd4UlRfQ1BVbF9STjgzaS03MkFtWmJsOUo4OVNoVFFoX2ZzbS1fblpQSWpKS0ZvSUM2M1J3cnh3dDBzMU8yd3pNY0ZDUUNXSTFuUnQtMjNmeWQxNU9IQ1lWYVYxcTZqRnpnR1BSd0pkeEdlemhmQTMtYThTVmladl8tekxSY3RaNHRfNlhkU2dR?oc=5",
+      "headline": "A 4-Team Trade Idea To Fix Every New York Knicks Problem - Bleacher Report",
+      "summary": "Latest report from Bleacher Report.",
+      "source_line": "LIVE • Bleacher Report • Fri, 01 Jan 2027 14:40:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSE9TazQ3UXh6dU5HX2dra2lxUHFRY3JhbklsN1A4MnJmVkxNek9pbGVVTVVoMWtGVmZGT3ZCQ0g5Rzc3ZmFsamhxdnVvd2JPVGczU1BTX0hsODhsQl9fMC1fTTVONGVxTmt2ZU9WVlFnN19PSkFhTXJsLWk5MlI3czg4Ymd6TUVuOTgwTm5UcWN5T2ppNXQyOHNrcTY?oc=5",
       "image": "",
       "reflection": {
         "verse_text": "Seek peace and pursue it.",
@@ -746,10 +746,10 @@
     {
       "id": "live-54",
       "category": "New York",
-      "headline": "FDNY: 8 hurt after truck explodes in East Village - NBC New York",
-      "summary": "Latest report from NBC New York.",
-      "source_line": "LIVE • NBC New York • Fri, 01 Jan 2027 17:15:24 GMT",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdFVyME1qS0NXLVpQRzJ3QW5ueUlwQ3lxemE0R3NtWTNXbm1DVU9WbWtQMUg2bGxwekM3YmtpemlXcThyZV9jUDAxQ3ljekR2OVZGVWU5SklYX29aYy1feEt4MmhVNGlHVGQzalJfX2E2bVVIek85blpYQkI4SGhKLWFQV0hFMTQ5cmRCXzlZdEZveE1ydmhkR2tLTXVISTVqOTkwT1pBLWE3c01R0gG0AUFVX3lxTE1lVl95OGQyRDhpTDJrbnIxd1NiLTk1bnRya1RqMk1UTTZ4bWlpdEVUSzlNY0JQRFAyUUktNmNpbFhxTTZJNDJ6UE9TMF9fR3M5WjBMWF9XWTZKdldEUkE5eWRYcUl1VVlucGljY05oSDZfRzdfZG0tZWZweC1ZaFE5dlhZOE9HTXhQd3J1YXg1Rmg1RGNiTlQ4M2xrTDV1MXBaVWozRVBQQkRNVmV6US02NGtDZw?oc=5",
+      "headline": "Spencer Jones (thumb) remains out vs. New York - NBC Sports",
+      "summary": "Latest report from NBC Sports.",
+      "source_line": "LIVE • NBC Sports • Thu, 31 Dec 2026 08:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYms0UEl1V1JfUjZwZFNuYWlVRVFMcmJ1WnVuZ28teHBRSzA2ZVk0ZGxSUWlKSjR3TnFiSjBjYzByczhBZF8tVjVxNGNNNW5vMWt0YUFucXRZY3FRRTJ6VWxBV000WU1tbTVuY1NzTmtNU2hrM3pwazlGbUxzaTBjZGRPYnhBSkJWcXhCalQ0M1ZhXzBEMHh0NEc0Y2ZwTUlrSmszTjZsdG9sekNZbUZpaw?oc=5",
       "image": "",
       "reflection": {
         "verse_text": "Seek peace and pursue it.",
@@ -760,10 +760,10 @@
     {
       "id": "live-55",
       "category": "New York",
-      "headline": "Ota Benga: The man a New York City zoo put on display in 1906 - Popular Science",
-      "summary": "Latest report from Popular Science.",
-      "source_line": "LIVE • Popular Science • Fri, 01 Jan 2027 14:13:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBDR3NhVmZlQ1YzVXg5ejBnTEppU0JfRDJjUEJ4NktqMEo1UG1UUW45dktSb05FTEVrLVFsMnFSUFY2SFdRT0EybnJWZzRTTVJrOGJZUW5ubFFCY2xYaW1WeA?oc=5",
+      "headline": "7 Knicks Who Could Be Entering Their Final Year With New York in 2027 - Sports Illustrated",
+      "summary": "Latest report from Sports Illustrated.",
+      "source_line": "LIVE • Sports Illustrated • Sat, 02 Jan 2027 00:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU1NiUi1hNzlmX0haeE43YUNfYVBpT0lNOXRlNWh6TWEzS2tJQlRUNlp3d0xYcVRfdWZtdDJCVFBpbVZzWDZGUnJNMWJJTGVPVlREU2pMbjZxbmZVTTdVYXFCQllYbUJBU2lVOWdiVlI1VTR6N1AybF9fQUw4dEdzaUFBN25KTUoyN3FVV2JOMGVzRDlud3F2WDNTbTd6MjIxbFhzRGxHbm1FaVotVjlpRUtNeTlGaFRa?oc=5",
       "image": "",
       "reflection": {
         "verse_text": "Seek peace and pursue it.",
@@ -774,10 +774,10 @@
     {
       "id": "live-56",
       "category": "New York",
-      "headline": "Andy Cohen and Anderson Cooper Host New Year’s Eve Live in N.Y.C., Plus Hailey Bieber and More - People.com",
-      "summary": "Latest report from People.com.",
-      "source_line": "LIVE • People.com • Fri, 01 Jan 2027 17:00:00 GMT",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQLWNOemlVa1FCdmY2dW4yZVg5Rm90T3lRQWV6X0xCQVI1MmhyTkU0VWt6NDAyazhGQ195V2d0blJOZGJRSWtjZzNPYTR0WEp3RFI5YmVha2JoY2Z1c09GaTdEYXRyMi1aN2xfOXlxOUl0MzZZaXoxTEFmVUU4TnN4V284M0FRMTVqM2FXWms0TlhkQXZHTU1WdTNWb1E?oc=5",
+      "headline": "8 injured after box truck explodes in New York City's East Village: Police - ABC News - Breaking News, Latest News and Videos",
+      "summary": "Latest report from ABC News - Breaking News, Latest News and Videos.",
+      "source_line": "LIVE • ABC News - Breaking News, Latest News and Videos • Fri, 01 Jan 2027 22:51:23 GMT",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbVh6ZWZsUkhjckk1QWl0VVNuaVotNnBqUzQ3S2FVT2FiNExtNnA5QjFkNGdZUEhsc3EtSlYtb2JfazBBcnRmYUN4ZFB2VzhGdDB5ODk0RGRaSS1IRU5fVjV6cWdWck02MEwyU0xBdlZJbzhrbVpNSnBtTTd4UFFpeXRMUE5RMTM2ZFh6YWV30gGTAUFVX3lxTFBuWk1QVWNYRWVfUEVESEMyVmpZNWR6cjNqMEp4TU54cEdIekJFV3hUTWdFYkdFVkhkQXFvOFRhUmRGeVphS1hOYzYwLUNTYnN0MlNxVHhpcFowV1BWZl9KTEdodHJja2pzZXRaS2NNU2dwQmJ5OXpRaF9tWHFVTXRocnhFcDI4Zy1vQ1Nyd2hfZ0JPWQ?oc=5",
       "image": "",
       "reflection": {
         "verse_text": "Seek peace and pursue it.",
@@ -788,10 +788,10 @@
     {
       "id": "live-57",
       "category": "New York",
-      "headline": "New York’s AI safety law takes effect, requiring developers to report critical incidents within 72 hours - Reuters",
-      "summary": "Latest report from Reuters.",
-      "source_line": "LIVE • Reuters • Fri, 01 Jan 2027 11:43:52 GMT",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTU5UOW9acFZRLXJWbGl4NGtGWU1haThZUWsyZUJvTnZiUmZQcXA3cjZqcFhycjVqWFpVaE1RbzdLMkpVbXQ3bEt5WXZ6M1dTaXVLS0tXM3MxY3U1Qi01NlkyMzNjTzVHcEk1bEk5YmNsX3F0d0VxUG90ZGRyeEFwTG9ESkxMQkp6N0JsLUZVN0h2aFZsTldfS05hME1icVMyQloxcDJsWVktT3l0RkdLaGFEbGJKZWtyUlhtTkdEZ29mMW40?oc=5",
+      "headline": "Propane tank on truck’s makeshift stove blamed for NYC explosion that injured 8 - Los Angeles Times",
+      "summary": "Latest report from Los Angeles Times.",
+      "source_line": "LIVE • Los Angeles Times • Sat, 02 Jan 2027 02:35:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOa2k0WUhTT2RvSXA2REI3aEkwMml5Z09ON2ZNQUsycFV1ckp6NFRiNjc4ZEUyRG5Qd2VXb3pucUpNSjBjYkRBN0hnMlRDQ1Vja2ZjQk5aWkdjWnpEek9kVDloREtiNlJrZGVGWGJQaWFkTmNoY0ppdnU0TDR0NjFoZk9SbTNYUmhaRHVjNzlwd24xQlUtQlhVQ29ETEpIUXJYUFRtQmVXNHIyeVRSb1ZoMG56a1h1MFlZUnIxUjYwVUd5Nk4yQTVZaU5qZG4?oc=5",
       "image": "",
       "reflection": {
         "verse_text": "Seek peace and pursue it.",
@@ -802,10 +802,38 @@
     {
       "id": "live-58",
       "category": "New York",
-      "headline": "Coney Island New Year’s Day Polar Bear Plunge 2027 - New York Daily News",
-      "summary": "Latest report from New York Daily News.",
-      "source_line": "LIVE • New York Daily News • Fri, 01 Jan 2027 21:21:59 GMT",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcUl3OGdUSDFfeXh2TmV6X0dBOFRsNnkyc3lLbDNWU3lrbTkwYk5xVk8wc24xcVZSVFJpTGxDbVBpWDlIdUhpei1PaTZGVDUxVXlkY184c2h4WlpKSE1vRndNakJ1a2oteWl1SVMzaEQyczVqWnJXYlhMS2N2RHdnQU5FYXMzTVF5OFJZbTdFX29rYzQ?oc=5",
+      "headline": "Vincent Van Gogh masterpiece vandalized at MoMA: police - PIX11",
+      "summary": "Latest report from PIX11.",
+      "source_line": "LIVE • PIX11 • Fri, 01 Jan 2027 23:43:43 GMT",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQlE0aGRXM084cDhxMmZHQTllbUVUZXhYS0x5OGlRQmFRWFhUQnJMRVBITl9KX2lYaEJsQUw2dTAxMnZoWS1oNXByX0Jhc3lGSmVuYzdsdUN4THNDeTRuemI3Z0g4dTF2al9kd1B1RF9QZkQtSGZUTUVnN3lpQmJPaV9MRGRDbWd3dEhSVHh0X3Y5U2_SAZgBQVVfeXFMUERUcFhCOXRUUGNBY19hbG84bzlfRm41LUgwWjkxdzBPYTUxQkU2a1JPR3dQZGRLNE5kNWZEQUgzUU1kTkZMMjdibTJ5eERsbzRIM3NlNHM2WmVOQTMzSVJINmRXcGlBMzdXS0l3ZlRhZWZtanZmZTRNUmFVSXozVlBkOEF2OG4wM2xlR3JySHcxZHlGc0lFbkM?oc=5",
+      "image": "",
+      "reflection": {
+        "verse_text": "Seek peace and pursue it.",
+        "verse_reference": "Psalm 34:14",
+        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
+      }
+    },
+    {
+      "id": "live-59",
+      "category": "New York",
+      "headline": "Times Square New Year's Eve 2027: Ball drops in New York City - ABC7 New York",
+      "summary": "Latest report from ABC7 New York.",
+      "source_line": "LIVE • ABC7 New York • Thu, 31 Dec 2026 19:20:08 GMT",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOei1oVHh6aVh4SHFkdmdmckJseEV5VEdCNXotanhELVJEQy1MVl91aHljZWtLbGdGVzFQVXBQUjhuVzZNNzJ1c0VKYlUyaXBUZ21FZy1pVTUwazB4NjlSZ2lLbXNTS2RjN3JVcEFWTF96MU11UUVMZWpzVzhQd2FtT1JqRWtGVjBhZnd6bUdhdVhhWUJwNEtuZWdlaEF0LU9sbGRXWUt0Sm53QdIBrwFBVV95cUxOYTlRcHo1TThOMUg1d1laZ0JyQ0JrUmRzX3dvM1FEYWZELUVFOUJGX0hHUkttX1dnLTRJX3FoWlMxSVJZUnRveWRiQ3daakN6UGpxWXJONm00T3VoS0dYRFZrV3JNelJ3YzV1RDZMM0xOYm1RaFpzTFhZSFc1M1RDX3gwdHczQ0tZVjZkVWxqR2laUWJHWVA5dkl6UEsxVE8xN2JQRDdjVm9MOHVNUTM4?oc=5",
+      "image": "",
+      "reflection": {
+        "verse_text": "Seek peace and pursue it.",
+        "verse_reference": "Psalm 34:14",
+        "message": "Even when the news is difficult, we can answer the world with truth, compassion, responsibility, and a commitment to peace."
+      }
+    },
+    {
+      "id": "live-60",
+      "category": "New York",
+      "headline": "Andy Cohen and Anderson Cooper Host New Year’s Eve Live in N.Y.C., Plus Hailey Bieber and More - People.com",
+      "summary": "Latest report from People.com.",
+      "source_line": "LIVE • People.com • Fri, 01 Jan 2027 17:00:00 GMT",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQLWNOemlVa1FCdmY2dW4yZVg5Rm90T3lRQWV6X0xCQVI1MmhyTkU0VWt6NDAyazhGQ195V2d0blJOZGJRSWtjZzNPYTR0WEp3RFI5YmVha2JoY2Z1c09GaTdEYXRyMi1aN2xfOXlxOUl0MzZZaXoxTEFmVUU4TnN4V284M0FRMTVqM2FXWms0TlhkQXZHTU1WdTNWb1E?oc=5",
       "image": "",
       "reflection": {
         "verse_text": "Seek peace and pursue it.",
